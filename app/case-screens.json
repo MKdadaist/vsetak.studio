@@ -24,6 +24,20 @@
       ]
     },
     {
+      "layout": "single",
+      "slots": [
+        {
+          "kind": "image",
+          "src": "/media/vne-establishmenta/vne-covers-fan-names-3a716fc3-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/vne-establishmenta/src/vne-covers-fan-names-3a716fc3.webp"
+        }
+      ]
+    },
+    {
       "layout": "main-2",
       "slots": [
         {
