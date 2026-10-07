@@ -37,22 +37,35 @@
         },
         {
           "kind": "image",
-          "src": "/media/vne-establishmenta/vne-covers-wall-993d749a-1000x618-z1.27-81-69.webp",
+          "src": "/media/vne-establishmenta/vne-covers-wall-993d749a-1000x618-50-50.webp",
           "focus": [
-            81,
-            69
+            50,
+            50
           ],
-          "original": "/media/vne-establishmenta/src/vne-covers-wall-993d749a.webp",
-          "zoom": 1.27
+          "original": "/media/vne-establishmenta/src/vne-covers-wall-993d749a.webp"
         },
         {
           "kind": "image",
-          "src": "/media/vne-establishmenta/dsc00310-8c544f74-1000x382-40-53.webp",
+          "src": "/media/vne-establishmenta/dsc00310-8c544f74-1000x382-50-50.webp",
           "focus": [
-            40,
-            53
+            50,
+            50
           ],
           "original": "/media/vne-establishmenta/src/dsc00310-8c544f74.webp"
+        }
+      ]
+    },
+    {
+      "layout": "single",
+      "slots": [
+        {
+          "kind": "image",
+          "src": "/media/vne-establishmenta/vne-spreads-two-7321471c-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/vne-establishmenta/src/vne-spreads-two-7321471c.webp"
         }
       ]
     },
@@ -70,20 +83,19 @@
         },
         {
           "kind": "image",
-          "src": "/media/vne-establishmenta/dsc00301-be863632-618x1000-z1.11-48-0.webp",
+          "src": "/media/vne-establishmenta/dsc00301-be863632-618x1000-50-50.webp",
           "focus": [
-            48,
-            0
+            50,
+            50
           ],
-          "original": "/media/vne-establishmenta/src/dsc00301-be863632.webp",
-          "zoom": 1.11
+          "original": "/media/vne-establishmenta/src/dsc00301-be863632.webp"
         },
         {
           "kind": "image",
-          "src": "/media/vne-establishmenta/dsc00005-a5b6b174-618x1000-0-72.webp",
+          "src": "/media/vne-establishmenta/dsc00005-a5b6b174-618x1000-50-50.webp",
           "focus": [
-            0,
-            72
+            50,
+            50
           ],
           "original": "/media/vne-establishmenta/src/dsc00005-a5b6b174.webp"
         }
