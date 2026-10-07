@@ -38,7 +38,7 @@
       ]
     },
     {
-      "layout": "main-2",
+      "layout": "main-portrait",
       "slots": [
         {
           "kind": "image",
@@ -51,7 +51,21 @@
         },
         {
           "kind": "image",
-          "src": "/media/vne-establishmenta/vne-covers-wall-993d749a-1000x618-50-50.webp",
+          "src": "/media/vne-establishmenta/vne-entrance-poster-f752222a-618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/vne-establishmenta/src/vne-entrance-poster-f752222a.webp"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "slots": [
+        {
+          "kind": "image",
+          "src": "/media/vne-establishmenta/vne-covers-wall-993d749a-1618x1000-50-50.webp",
           "focus": [
             50,
             50
@@ -60,7 +74,7 @@
         },
         {
           "kind": "image",
-          "src": "/media/vne-establishmenta/dsc00310-8c544f74-1000x382-50-50.webp",
+          "src": "/media/vne-establishmenta/dsc00310-8c544f74-1618x1000-50-50.webp",
           "focus": [
             50,
             50
