@@ -922,61 +922,6 @@
           "original": "/media/catalogs/src/разворот-2-ad1838e0.webp"
         }
       ]
-    },
-    {
-      "layout": "pair",
-      "slots": [
-        {
-          "kind": "image",
-          "src": "/media/catalogs/dsc01446-a7e6495a-1618x1000-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/catalogs/src/dsc01446-a7e6495a.webp"
-        },
-        {
-          "kind": "image",
-          "src": "/media/catalogs/dsc00535-d88d7d8f-1618x1000-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/catalogs/src/dsc00535-d88d7d8f.webp"
-        }
-      ]
-    },
-    {
-      "layout": "main-2",
-      "slots": [
-        {
-          "kind": "image",
-          "src": "/media/catalogs/dsc02162-89aa7439-1618x1000-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/catalogs/src/dsc02162-89aa7439.webp"
-        },
-        {
-          "kind": "image",
-          "src": "/media/catalogs/dsc02090-e0a81812-1000x618-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/catalogs/src/dsc02090-e0a81812.webp"
-        },
-        {
-          "kind": "image",
-          "src": "/media/catalogs/dsc02138-40ce18f2-1000x382-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/catalogs/src/dsc02138-40ce18f2.webp"
-        }
-      ]
     }
   ],
   "uberbau-books": [
@@ -1484,6 +1429,63 @@
             50
           ],
           "original": "/media/raumtrigger/src/cover-macro-c2a9b829.webp"
+        }
+      ]
+    }
+  ],
+  "sam-catalogs": [
+    {
+      "layout": "pair",
+      "slots": [
+        {
+          "kind": "image",
+          "src": "/media/sam-catalogs/dsc01446-a7e6495a-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/sam-catalogs/src/dsc01446-a7e6495a.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/sam-catalogs/dsc00535-d88d7d8f-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/sam-catalogs/src/dsc00535-d88d7d8f.webp"
+        }
+      ]
+    },
+    {
+      "layout": "main-2",
+      "slots": [
+        {
+          "kind": "image",
+          "src": "/media/sam-catalogs/dsc02162-89aa7439-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/sam-catalogs/src/dsc02162-89aa7439.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/sam-catalogs/dsc02090-e0a81812-1000x618-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/sam-catalogs/src/dsc02090-e0a81812.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/sam-catalogs/dsc02138-40ce18f2-1000x382-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/sam-catalogs/src/dsc02138-40ce18f2.webp"
         }
       ]
     }
