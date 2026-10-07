@@ -1375,5 +1375,117 @@
         }
       ]
     }
+  ],
+  "raumtrigger": [
+    {
+      "layout": "main-2",
+      "slots": [
+        {
+          "kind": "image",
+          "src": "/media/raumtrigger/poster-e745c353-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/raumtrigger/src/poster-e745c353.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/raumtrigger/cover-title-0a5361e9-1000x618-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/raumtrigger/src/cover-title-0a5361e9.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/raumtrigger/postcards-set-9e771bdf-1000x382-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/raumtrigger/src/postcards-set-9e771bdf.webp"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "slots": [
+        {
+          "kind": "image",
+          "src": "/media/raumtrigger/spread-ulay-44a8d41e-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/raumtrigger/src/spread-ulay-44a8d41e.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/raumtrigger/spread-knecht-bd47bf53-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/raumtrigger/src/spread-knecht-bd47bf53.webp"
+        }
+      ]
+    },
+    {
+      "layout": "main-2",
+      "slots": [
+        {
+          "kind": "image",
+          "src": "/media/raumtrigger/catalog-band-78378b34-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/raumtrigger/src/catalog-band-78378b34.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/raumtrigger/leaflets-fan-fe5cab2b-1000x618-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/raumtrigger/src/leaflets-fan-fe5cab2b.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/raumtrigger/postcards-grid-f4097383-1000x382-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/raumtrigger/src/postcards-grid-f4097383.webp"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "slots": [
+        {
+          "kind": "image",
+          "src": "/media/raumtrigger/spread-vogl-3b0b8e7a-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/raumtrigger/src/spread-vogl-3b0b8e7a.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/raumtrigger/cover-macro-c2a9b829-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/raumtrigger/src/cover-macro-c2a9b829.webp"
+        }
+      ]
+    }
   ]
 }
