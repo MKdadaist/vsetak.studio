@@ -75,6 +75,10 @@ async function uploadFile(slug: string, file: File) {
 
 export function AdminEditor() {
   const [slug, setSlug] = useState(directions[0].cases[0].slug);
+  // Правка названия направления и создание кейса пишут в app/cases.ts,
+  // поэтому после ответа страница перезагружается.
+  const [editing, setEditing] = useState<string | null>(null);
+  const [adding, setAdding] = useState<string | null>(null);
   const item = findAnyCase(slug)!;
   const [screens, setScreens] = useState<Screen[]>(() => initialScreens(item));
   const [dirty, setDirty] = useState(false);
@@ -252,6 +256,41 @@ export function AdminEditor() {
     setStatus(null);
   };
 
+  async function post(path: string, body: unknown) {
+    const res = await fetch(`/__admin/${path}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error ?? "Не получилось");
+    return data as { slug?: string };
+  }
+
+  async function renameDirection(id: string, title: string) {
+    setEditing(null);
+    const direction = directions.find((d) => d.id === id);
+    if (!title.trim() || title === direction?.title) return;
+    try {
+      await post("direction", { id, title });
+      window.location.reload();
+    } catch (error) {
+      setStatus((error as Error).message);
+    }
+  }
+
+  async function createCase(direction: string, title: string) {
+    setAdding(null);
+    if (!title.trim()) return;
+    try {
+      const data = await post("case", { direction, title });
+      window.location.hash = data.slug ? `#${data.slug}` : "";
+      window.location.reload();
+    } catch (error) {
+      setStatus((error as Error).message);
+    }
+  }
+
   if (!isDev) {
     return (
       <main className="admin-off">
@@ -268,7 +307,29 @@ export function AdminEditor() {
         </p>
         {directions.map((direction) => (
           <section key={direction.id}>
-            <h2>{direction.title}</h2>
+            {editing === direction.id ? (
+              <input
+                className="admin-rename"
+                defaultValue={direction.title}
+                ref={(node) => node?.focus()}
+                onBlur={(e) => renameDirection(direction.id, e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter") e.currentTarget.blur();
+                  if (e.key === "Escape") setEditing(null);
+                }}
+              />
+            ) : (
+              <h2>
+                <button
+                  type="button"
+                  className="admin-rename-trigger"
+                  title="Переименовать направление"
+                  onClick={() => setEditing(direction.id)}
+                >
+                  {direction.title}
+                </button>
+              </h2>
+            )}
             {direction.cases.map((c) => {
               const thumb = firstImage(c);
               return (
@@ -287,6 +348,26 @@ export function AdminEditor() {
                 </button>
               );
             })}
+            {adding === direction.id ? (
+              <input
+                className="admin-rename is-new"
+                placeholder="Название кейса"
+                ref={(node) => node?.focus()}
+                onBlur={(e) => createCase(direction.id, e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === "Enter") e.currentTarget.blur();
+                  if (e.key === "Escape") setAdding(null);
+                }}
+              />
+            ) : (
+              <button
+                type="button"
+                className="admin-new-case"
+                onClick={() => setAdding(direction.id)}
+              >
+                + Новый кейс
+              </button>
+            )}
           </section>
         ))}
       </aside>

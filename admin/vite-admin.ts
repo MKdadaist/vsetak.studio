@@ -61,6 +61,23 @@ function safeSlug(slug: unknown): string {
   return slug;
 }
 
+const TRANSLIT: Record<string, string> = {
+  а: "a", б: "b", в: "v", г: "g", д: "d", е: "e", ё: "e", ж: "zh", з: "z",
+  и: "i", й: "y", к: "k", л: "l", м: "m", н: "n", о: "o", п: "p", р: "r",
+  с: "s", т: "t", у: "u", ф: "f", х: "h", ц: "c", ч: "ch", ш: "sh", щ: "sch",
+  ъ: "", ы: "y", ь: "", э: "e", ю: "yu", я: "ya",
+};
+
+function slugify(title: string) {
+  const slug = title
+    .toLowerCase()
+    .replace(/[а-яё]/g, (letter) => TRANSLIT[letter] ?? "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 40);
+  return slug || "case";
+}
+
 function baseName(name: string) {
   const stem = path.basename(name).replace(/\.[^.]+$/, "");
   const clean = stem
@@ -74,6 +91,7 @@ function baseName(name: string) {
 export function adminPlugin(): Plugin {
   let root = process.cwd();
   const publicDir = () => path.join(root, "public");
+  const casesFile = () => path.join(root, "app", "cases.ts");
   const screensFile = () => path.join(root, "app", "case-screens.json");
   const layoutsFile = () => path.join(root, "app", "case-layouts.json");
 
@@ -203,6 +221,65 @@ export function adminPlugin(): Plugin {
     }
   }
 
+  // Название направления правится прямо в app/cases.ts: находим блок по id
+  // и заменяем ближайший title.
+  async function renameDirection(req: IncomingMessage) {
+    const body = JSON.parse((await readBody(req)).toString("utf8"));
+    const id = String(body.id ?? "");
+    const title = String(body.title ?? "").trim();
+    if (!/^[a-z0-9-]+$/.test(id)) throw new Error("Некорректный id направления");
+    if (!title) throw new Error("Пустое название");
+
+    const source = await readFile(casesFile(), "utf8");
+    const at = source.indexOf(`    id: "${id}",`);
+    if (at === -1) throw new Error("Направление не найдено");
+    const titleAt = source.indexOf('    title: "', at);
+    const lineEnd = source.indexOf('",\n', titleAt);
+    if (titleAt === -1 || lineEnd === -1) throw new Error("Не нашёл название направления");
+
+    const next =
+      source.slice(0, titleAt) +
+      `    title: ${JSON.stringify(title)},` +
+      source.slice(lineEnd + 2);
+    await writeFile(casesFile(), next);
+    return { id, title };
+  }
+
+  // Новый кейс дописывается первым в выбранное направление: заголовок и slug,
+  // остальное заполняется в админке и в app/cases.ts.
+  async function createCase(req: IncomingMessage) {
+    const body = JSON.parse((await readBody(req)).toString("utf8"));
+    const direction = String(body.direction ?? "");
+    const title = String(body.title ?? "").trim();
+    if (!/^[a-z0-9-]+$/.test(direction)) throw new Error("Некорректное направление");
+    if (!title) throw new Error("Пустое название кейса");
+
+    const source = await readFile(casesFile(), "utf8");
+    let slug = slugify(title);
+    if (source.includes(`slug: "${slug}"`)) slug = `${slug}-${Date.now().toString(36).slice(-4)}`;
+
+    const at = source.indexOf(`    id: "${direction}",`);
+    if (at === -1) throw new Error("Направление не найдено");
+    const listAt = source.indexOf("    cases: [", at);
+    if (listAt === -1) throw new Error("Не нашёл список кейсов направления");
+    const insertAt = source.indexOf("\n", listAt) + 1;
+
+    const block =
+      `      {\n` +
+      `        slug: ${JSON.stringify(slug)},\n` +
+      `        title: ${JSON.stringify(title)},\n` +
+      `        client: "",\n` +
+      `        year: "",\n` +
+      `        role: "",\n` +
+      `        summary: "",\n` +
+      `        cover: "grid",\n` +
+      `        sections: [],\n` +
+      `      },\n`;
+
+    await writeFile(casesFile(), source.slice(0, insertAt) + block + source.slice(insertAt));
+    return { slug, title, direction };
+  }
+
   async function save(req: IncomingMessage) {
     const body = JSON.parse((await readBody(req)).toString("utf8"));
     const slug = safeSlug(body.slug);
@@ -298,6 +375,12 @@ export function adminPlugin(): Plugin {
           }
           if (req.method === "POST" && url.pathname === "/__admin/save") {
             return send(res, 200, await save(req));
+          }
+          if (req.method === "POST" && url.pathname === "/__admin/direction") {
+            return send(res, 200, await renameDirection(req));
+          }
+          if (req.method === "POST" && url.pathname === "/__admin/case") {
+            return send(res, 200, await createCase(req));
           }
           send(res, 404, { error: "Нет такого метода" });
         } catch (error) {
