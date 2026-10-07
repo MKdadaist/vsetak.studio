@@ -37,19 +37,20 @@
         },
         {
           "kind": "image",
-          "src": "/media/vne-establishmenta/vne-covers-wall-993d749a-1000x618-50-50.webp",
+          "src": "/media/vne-establishmenta/vne-covers-wall-993d749a-1000x618-z1.27-81-69.webp",
           "focus": [
-            50,
-            50
+            81,
+            69
           ],
-          "original": "/media/vne-establishmenta/src/vne-covers-wall-993d749a.webp"
+          "original": "/media/vne-establishmenta/src/vne-covers-wall-993d749a.webp",
+          "zoom": 1.27
         },
         {
           "kind": "image",
-          "src": "/media/vne-establishmenta/dsc00310-8c544f74-1000x382-50-50.webp",
+          "src": "/media/vne-establishmenta/dsc00310-8c544f74-1000x382-40-53.webp",
           "focus": [
-            50,
-            50
+            40,
+            53
           ],
           "original": "/media/vne-establishmenta/src/dsc00310-8c544f74.webp"
         }
@@ -69,19 +70,20 @@
         },
         {
           "kind": "image",
-          "src": "/media/vne-establishmenta/dsc00301-be863632-618x1000-50-50.webp",
+          "src": "/media/vne-establishmenta/dsc00301-be863632-618x1000-z1.11-48-0.webp",
           "focus": [
-            50,
-            50
+            48,
+            0
           ],
-          "original": "/media/vne-establishmenta/src/dsc00301-be863632.webp"
+          "original": "/media/vne-establishmenta/src/dsc00301-be863632.webp",
+          "zoom": 1.11
         },
         {
           "kind": "image",
-          "src": "/media/vne-establishmenta/dsc00005-a5b6b174-618x1000-50-50.webp",
+          "src": "/media/vne-establishmenta/dsc00005-a5b6b174-618x1000-0-72.webp",
           "focus": [
-            50,
-            50
+            0,
+            72
           ],
           "original": "/media/vne-establishmenta/src/dsc00005-a5b6b174.webp"
         }
@@ -137,7 +139,7 @@
       ]
     },
     {
-      "layout": "pair",
+      "layout": "main-3",
       "slots": [
         {
           "kind": "image",
@@ -150,21 +152,24 @@
         },
         {
           "kind": "image",
-          "src": "/media/triathlon/scr-20260922-qaux-48d50bcc-1618x1000-50-50.webp",
+          "src": "/media/triathlon/scr-20260922-qaux-48d50bcc-1000x1000-49-32.webp",
           "focus": [
-            50,
-            50
+            49,
+            32
           ],
-          "original": "/media/triathlon/src/scr-20260922-qaux-48d50bcc.webp"
-        }
+          "original": "/media/triathlon/src/scr-20260922-qaux-48d50bcc.webp",
+          "zoom": 1
+        },
+        null,
+        null
       ]
     },
     {
-      "layout": "slides-4",
+      "layout": "main-2",
       "slots": [
         {
           "kind": "image",
-          "src": "/media/triathlon/tri4w-9c8cf58c-16x9-50-50.webp",
+          "src": "/media/triathlon/tri4w-9c8cf58c-1618x1000-50-50.webp",
           "focus": [
             50,
             50
@@ -173,31 +178,14 @@
         },
         {
           "kind": "image",
-          "src": "/media/triathlon/tri11w-f8ea3321-16x9-50-50.webp",
+          "src": "/media/triathlon/tri11w-f8ea3321-1000x618-50-50.webp",
           "focus": [
             50,
             50
           ],
           "original": "/media/triathlon/src/tri11w-f8ea3321.webp"
         },
-        {
-          "kind": "image",
-          "src": "/media/triathlon/tri17w-081aa361-16x9-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/triathlon/src/tri17w-081aa361.webp"
-        },
-        {
-          "kind": "image",
-          "src": "/media/triathlon/tri24w-018bf9be-16x9-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/triathlon/src/tri24w-018bf9be.webp"
-        }
+        null
       ]
     }
   ],
@@ -463,15 +451,7 @@
     {
       "layout": "main-2",
       "slots": [
-        {
-          "kind": "image",
-          "src": "/media/inova/ino3-c2d4b015-1618x1000-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/inova/src/ino3-c2d4b015.webp"
-        },
+        null,
         {
           "kind": "image",
           "src": "/media/inova/ino1-3492c754-1000x618-50-50.webp",
@@ -481,15 +461,7 @@
           ],
           "original": "/media/inova/src/ino1-3492c754.webp"
         },
-        {
-          "kind": "image",
-          "src": "/media/inova/ino4-549c456c-1000x382-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/inova/src/ino4-549c456c.webp"
-        }
+        null
       ]
     },
     {
@@ -660,34 +632,44 @@
   ],
   "logos": [
     {
-      "layout": "trio-43",
+      "layout": "slides-4",
       "slots": [
         {
           "kind": "image",
-          "src": "/media/logos/logo-uberbau-21d3d557-1618x1000-50-50.webp",
+          "src": "/media/logos/logo-inova-793e6205-16x9-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/logos/src/logo-inova-793e6205.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/logos/logo-vne-925468db-16x9-z1.11-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/logos/src/logo-vne-925468db.webp",
+          "zoom": 1.11
+        },
+        {
+          "kind": "image",
+          "src": "/media/logos/logo-brewery-eacaa9cf-16x9-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/logos/src/logo-brewery-eacaa9cf.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/logos/logo-uberbau-21d3d557-16x9-50-50.webp",
           "focus": [
             50,
             50
           ],
           "original": "/media/logos/src/logo-uberbau-21d3d557.webp"
-        },
-        {
-          "kind": "image",
-          "src": "/media/logos/logo-vne-925468db-1618x1000-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/logos/src/logo-vne-925468db.webp"
-        },
-        {
-          "kind": "image",
-          "src": "/media/logos/logo-triathlon-3e617b44-1618x1000-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/logos/src/logo-triathlon-3e617b44.webp"
         }
       ]
     },
@@ -696,21 +678,12 @@
       "slots": [
         {
           "kind": "image",
-          "src": "/media/logos/logo-simpla-db23bdd2-1618x1000-50-50.webp",
+          "src": "/media/logos/logo-triathlon-3e617b44-1618x1000-50-50.webp",
           "focus": [
             50,
             50
           ],
-          "original": "/media/logos/src/logo-simpla-db23bdd2.webp"
-        },
-        {
-          "kind": "image",
-          "src": "/media/logos/logo-inova-793e6205-1618x1000-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/logos/src/logo-inova-793e6205.webp"
+          "original": "/media/logos/src/logo-triathlon-3e617b44.webp"
         },
         {
           "kind": "image",
@@ -720,20 +693,6 @@
             50
           ],
           "original": "/media/logos/src/logo-kb-cb0672ec.webp"
-        }
-      ]
-    },
-    {
-      "layout": "pair",
-      "slots": [
-        {
-          "kind": "image",
-          "src": "/media/logos/logo-brewery-eacaa9cf-1618x1000-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/logos/src/logo-brewery-eacaa9cf.webp"
         },
         {
           "kind": "image",
@@ -744,6 +703,21 @@
           ],
           "original": "/media/logos/src/logo-sovet-3a70f6e9.webp"
         }
+      ]
+    },
+    {
+      "layout": "pair",
+      "slots": [
+        {
+          "kind": "image",
+          "src": "/media/logos/logo-simpla-db23bdd2-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/logos/src/logo-simpla-db23bdd2.webp"
+        },
+        null
       ]
     }
   ],
@@ -765,47 +739,26 @@
     {
       "layout": "slides-3",
       "slots": [
-        {
-          "kind": "image",
-          "src": "/media/rko/mockup-expert-dc46cb11-16x9-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/rko/src/mockup-expert-dc46cb11.webp"
-        },
-        {
-          "kind": "image",
-          "src": "/media/rko/mockup-topic-72d0b730-16x9-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/rko/src/mockup-topic-72d0b730.webp"
-        },
-        {
-          "kind": "image",
-          "src": "/media/rko/mockup-calendar-0e45c3c4-16x9-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/rko/src/mockup-calendar-0e45c3c4.webp"
-        }
+        null,
+        null,
+        null
       ]
     },
     {
-      "layout": "single",
+      "layout": "slides-4",
       "slots": [
         {
           "kind": "image",
-          "src": "/media/rko/cover-a-1c9c2e67-1618x1000-50-50.webp",
+          "src": "/media/rko/cover-a-1c9c2e67-16x9-50-50.webp",
           "focus": [
             50,
             50
           ],
           "original": "/media/rko/src/cover-a-1c9c2e67.webp"
-        }
+        },
+        null,
+        null,
+        null
       ]
     }
   ],
@@ -1257,6 +1210,156 @@
             50
           ],
           "original": "/media/health-museum/src/i-31-3c88d24b.webp"
+        }
+      ]
+    }
+  ],
+  "lune": [
+    {
+      "layout": "slides-4",
+      "slots": [
+        null,
+        {
+          "kind": "image",
+          "src": "/media/lune/01-16x9-50-50.webp",
+          "zoom": 1,
+          "original": "/media/lune/01.jpg"
+        },
+        null,
+        null
+      ]
+    },
+    {
+      "layout": "free",
+      "slots": [
+        null
+      ]
+    },
+    {
+      "layout": "free",
+      "slots": [
+        null
+      ]
+    }
+  ],
+  "historians": [
+    {
+      "layout": "single",
+      "slots": [
+        {
+          "kind": "embed",
+          "src": "https://uberbau-historians.vercel.app",
+          "title": "Историки о будущем — живой сайт"
+        }
+      ]
+    },
+    {
+      "layout": "main-2",
+      "slots": [
+        {
+          "kind": "image",
+          "src": "/media/historians/10-cover-top-3b85c504-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/historians/src/10-cover-top-3b85c504.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/historians/02-front-flap-folded-1944fd6f-1000x618-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/historians/src/02-front-flap-folded-1944fd6f.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/historians/01-flaps-unfolded-v2-dc001c03-1000x382-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/historians/src/01-flaps-unfolded-v2-dc001c03.webp"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "slots": [
+        {
+          "kind": "image",
+          "src": "/media/historians/01-title-top-facecd5c-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/historians/src/01-title-top-facecd5c.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/historians/02-contents-top-579ba3f2-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/historians/src/02-contents-top-579ba3f2.webp"
+        }
+      ]
+    },
+    {
+      "layout": "main-2",
+      "slots": [
+        {
+          "kind": "image",
+          "src": "/media/historians/03-article-top-21709e47-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/historians/src/03-article-top-21709e47.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/historians/05-pages-050-051-6e2f9b2f-1000x618-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/historians/src/05-pages-050-051-6e2f9b2f.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/historians/09-pages-214-215-acb8c09e-1000x382-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/historians/src/09-pages-214-215-acb8c09e.webp"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "slots": [
+        {
+          "kind": "image",
+          "src": "/media/historians/07-pages-124-125-10aa0e59-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/historians/src/07-pages-124-125-10aa0e59.webp"
+        },
+        {
+          "kind": "image",
+          "src": "/media/historians/03-rear-flap-folded-78057596-1618x1000-50-50.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "original": "/media/historians/src/03-rear-flap-folded-78057596.webp"
         }
       ]
     }
