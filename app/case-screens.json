@@ -1183,6 +1183,20 @@
   ],
   "lune": [
     {
+      "layout": "free",
+      "ratio": [
+        736,
+        528
+      ],
+      "slots": [
+        {
+          "kind": "video",
+          "src": "/media/lune/lune-key.mp4",
+          "alt": "Ключ — ключевой объект айдентики Lune"
+        }
+      ]
+    },
+    {
       "layout": "slides-4",
       "slots": [
         null,
@@ -1193,18 +1207,6 @@
           "original": "/media/lune/01.jpg"
         },
         null,
-        null
-      ]
-    },
-    {
-      "layout": "free",
-      "slots": [
-        null
-      ]
-    },
-    {
-      "layout": "free",
-      "slots": [
         null
       ]
     }

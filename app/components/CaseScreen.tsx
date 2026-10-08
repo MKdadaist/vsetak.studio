@@ -1,6 +1,6 @@
 "use client";
 
-import type { CSSProperties, ReactNode } from "react";
+import { useEffect, useRef, type CSSProperties, type ReactNode } from "react";
 import {
   layoutRatio,
   screenLayout,
@@ -9,6 +9,64 @@ import {
 } from "../screens";
 import type { CoverVariant } from "../cases";
 import { CaseCover } from "./CaseCover";
+
+// Видео в кейсе: беззвучная петля без панели управления.
+// Играет, только пока кадр виден, — остальные слайды листалки стоят на паузе.
+export function CaseVideo({
+  src,
+  alt,
+  position,
+}: {
+  src: string;
+  alt?: string;
+  position?: string;
+}) {
+  const ref = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const node = ref.current;
+    if (!node) return;
+    // Атрибут muted React проставляет свойством, поэтому автозапуск иногда не стартует.
+    node.muted = true;
+
+    let inView = false;
+    const sync = () => {
+      if (inView && !document.hidden) void node.play().catch(() => {});
+      else node.pause();
+    };
+
+    const watcher = new IntersectionObserver(
+      ([entry]) => {
+        inView = entry.isIntersecting;
+        sync();
+      },
+      { threshold: 0.2 },
+    );
+    watcher.observe(node);
+    // Во вкладке на фоне браузер ставит видео на паузу — возвращаем воспроизведение.
+    document.addEventListener("visibilitychange", sync);
+
+    return () => {
+      watcher.disconnect();
+      document.removeEventListener("visibilitychange", sync);
+    };
+  }, []);
+
+  return (
+    <video
+      ref={ref}
+      className="case-media"
+      src={src}
+      style={{ objectPosition: position }}
+      aria-label={alt || undefined}
+      autoPlay
+      muted
+      loop
+      playsInline
+      preload="metadata"
+    />
+  );
+}
 
 export function SlotMedia({ slot }: { slot: Slot }) {
   const position = slot.focus
@@ -21,17 +79,7 @@ export function SlotMedia({ slot }: { slot: Slot }) {
     );
   }
   if (slot.kind === "video") {
-    return (
-      <video
-        className="case-media"
-        src={slot.src}
-        style={{ objectPosition: position }}
-        controls
-        muted
-        loop
-        playsInline
-      />
-    );
+    return <CaseVideo src={slot.src} alt={slot.alt} position={position} />;
   }
   if (slot.kind === "embed") {
     return (

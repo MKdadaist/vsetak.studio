@@ -18,7 +18,7 @@ import {
 } from "../cases";
 import { layoutRatio, screenLayout, type Screen } from "../screens";
 import { CaseCover } from "./CaseCover";
-import { CaseScreen, SlotMedia } from "./CaseScreen";
+import { CaseScreen, CaseVideo, SlotMedia } from "./CaseScreen";
 
 export function MediaView({ m }: { m: MediaItem }) {
   if (m.kind === "cover") {
@@ -28,16 +28,7 @@ export function MediaView({ m }: { m: MediaItem }) {
     return <img className="case-media" src={m.src} alt={m.alt ?? ""} />;
   }
   if (m.kind === "video") {
-    return (
-      <video
-        className="case-media"
-        src={m.src}
-        controls
-        muted
-        loop
-        playsInline
-      />
-    );
+    return m.src ? <CaseVideo src={m.src} alt={m.alt} /> : null;
   }
   if (m.kind === "embed") {
     return (
