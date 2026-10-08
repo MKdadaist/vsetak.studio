@@ -817,12 +817,12 @@
         },
         {
           "kind": "image",
-          "src": "/media/presentations/b2-c97dd166-16x9-50-50.webp",
+          "src": "/media/presentations/photorealistic-shadow-mockup-v3b-1-5ee8b-16x9-50-50.webp",
+          "original": "/media/presentations/src/photorealistic-shadow-mockup-v3b-1-5ee8b402.webp",
           "focus": [
             50,
             50
-          ],
-          "original": "/media/presentations/s7/src/b2-c97dd166.webp"
+          ]
         },
         {
           "kind": "image",
@@ -845,11 +845,11 @@
       ]
     },
     {
-      "layout": "slides-4",
+      "layout": "pair",
       "slots": [
         {
           "kind": "image",
-          "src": "/media/presentations/a1w-727999e8-16x9-50-50.webp",
+          "src": "/media/presentations/a1w-727999e8-1618x1000-50-50.webp",
           "focus": [
             50,
             50
@@ -858,30 +858,12 @@
         },
         {
           "kind": "image",
-          "src": "/media/presentations/a2w-9fc417ab-16x9-50-50.webp",
+          "src": "/media/presentations/a2w-9fc417ab-1618x1000-50-50.webp",
           "focus": [
             50,
             50
           ],
           "original": "/media/presentations/az-education/src/a2w-9fc417ab.webp"
-        },
-        {
-          "kind": "image",
-          "src": "/media/presentations/b2-deeb86ef-16x9-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/presentations/az-education/src/b2-deeb86ef.webp"
-        },
-        {
-          "kind": "image",
-          "src": "/media/presentations/c1-8bfd056d-16x9-50-50.webp",
-          "focus": [
-            50,
-            50
-          ],
-          "original": "/media/presentations/az-education/src/c1-8bfd056d.webp"
         }
       ]
     },
@@ -890,12 +872,12 @@
       "slots": [
         {
           "kind": "image",
-          "src": "/media/presentations/p1-5f13122c-16x9-50-50.webp",
+          "src": "/media/presentations/artboard-1-6719226c-16x9-50-50.webp",
+          "original": "/media/presentations/src/artboard-1-6719226c.webp",
           "focus": [
             50,
             50
-          ],
-          "original": "/media/presentations/dym/src/p1-5f13122c.webp"
+          ]
         },
         {
           "kind": "image",
