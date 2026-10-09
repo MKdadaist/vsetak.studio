@@ -465,6 +465,7 @@ export const directions: Direction[] = [
       },
       {
         slug: "raumtrigger",
+        hidden: true,
         title: "RAUMTRIGGER",
         client: "Гёте-институт, пространство «Тайга»",
         year: "2012",

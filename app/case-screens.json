@@ -1375,25 +1375,27 @@
   ],
   "raumtrigger": [
     {
-      "layout": "main-2",
+      "layout": "portrait-2",
       "slots": [
         {
           "kind": "image",
-          "src": "/media/raumtrigger/poster-e745c353-1618x1000-50-50.webp",
+          "src": "/media/raumtrigger/poster-e745c353-r90-618x1000-50-50.webp",
           "focus": [
             50,
             50
           ],
-          "original": "/media/raumtrigger/src/poster-e745c353.webp"
+          "original": "/media/raumtrigger/src/poster-e745c353.webp",
+          "rotate": 90,
+          "alt": "Плакат выставки RAUMTRIGGER"
         },
         {
           "kind": "image",
-          "src": "/media/raumtrigger/cover-title-straight-69b34812-1000x618-50-50.webp",
+          "src": "/media/raumtrigger/cover-title-0a5361e9-1000x618-50-50.webp",
+          "original": "/media/raumtrigger/src/cover-title-0a5361e9.webp",
           "focus": [
             50,
             50
           ],
-          "original": "/media/raumtrigger/src/cover-title-straight-69b34812.webp",
           "alt": "Каталог RAUMTRIGGER: обложка и титульный разворот"
         },
         {
