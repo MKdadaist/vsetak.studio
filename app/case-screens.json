@@ -1388,12 +1388,13 @@
         },
         {
           "kind": "image",
-          "src": "/media/raumtrigger/cover-title-0a5361e9-1000x618-50-50.webp",
+          "src": "/media/raumtrigger/cover-title-straight-69b34812-1000x618-50-50.webp",
           "focus": [
             50,
             50
           ],
-          "original": "/media/raumtrigger/src/cover-title-0a5361e9.webp"
+          "original": "/media/raumtrigger/src/cover-title-straight-69b34812.webp",
+          "alt": "Каталог RAUMTRIGGER: обложка и титульный разворот"
         },
         {
           "kind": "image",
