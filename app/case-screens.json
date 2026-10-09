@@ -902,6 +902,21 @@
   ],
   "catalogs": [
     {
+      "layout": "free",
+      "ratio": [
+        1977,
+        795
+      ],
+      "slots": [
+        {
+          "kind": "image",
+          "src": "/media/catalogs/src/bolshaya-ryba-title-c133c9d5.webp",
+          "original": "/media/catalogs/src/bolshaya-ryba-title-c133c9d5.webp",
+          "alt": "Каталог «Поймать большую рыбу» — обложка"
+        }
+      ]
+    },
+    {
       "layout": "main-2",
       "slots": [
         {
