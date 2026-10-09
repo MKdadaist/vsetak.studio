@@ -1329,6 +1329,31 @@
       "slots": [
         {
           "kind": "image",
+          "src": "/media/historians/08-pages-150-151-322b879d-1618x1000-50-50.webp",
+          "original": "/media/historians/src/08-pages-150-151-322b879d.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "alt": "Разворот: Антонис Лиакос, «Утопическое и историческое мышление», с. 150–151"
+        },
+        {
+          "kind": "image",
+          "src": "/media/historians/06-pages-098-099-cb408104-1618x1000-50-50.webp",
+          "original": "/media/historians/src/06-pages-098-099-cb408104.webp",
+          "focus": [
+            50,
+            50
+          ],
+          "alt": "Разворот, с. 98–99"
+        }
+      ]
+    },
+    {
+      "layout": "pair",
+      "slots": [
+        {
+          "kind": "image",
           "src": "/media/historians/07-pages-124-125-10aa0e59-1618x1000-50-50.webp",
           "focus": [
             50,
@@ -1513,6 +1538,33 @@
             50
           ],
           "original": "/media/sam-catalogs/src/dsc02138-40ce18f2.webp"
+        }
+      ]
+    }
+  ],
+  "futuronika": [
+    {
+      "layout": "free",
+      "ratio": [
+        1920,
+        1080
+      ],
+      "slots": [
+        {
+          "kind": "image",
+          "src": "/media/futuronika/src/futuronika-hero-9dc75993.webp",
+          "original": "/media/futuronika/src/futuronika-hero-9dc75993.webp",
+          "alt": "Лендинг «Футуроника»: первый экран — «Будущее активировано»"
+        }
+      ]
+    },
+    {
+      "layout": "single",
+      "slots": [
+        {
+          "kind": "embed",
+          "src": "/futuronika/index.html",
+          "title": "Футуроника — лендинг"
         }
       ]
     }
