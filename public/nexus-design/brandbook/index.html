@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Брендбук Nexus · Nexus Search</title>
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/nx.css">
+<link rel="stylesheet" href="./brandbook.css">
+<style>body { margin: 0; background: var(--nexus-canvas); }</style>
+</head>
+<body>
+<!-- Reusable glyphs. Mark = знак «X» из гайдлайна, собранный из двух дуг; разведённые дуги = элемент «кавычки».
+     Это схема для веба: точные векторы берём из исходников логотипа. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="nx-mark" viewBox="0 0 64 80"><path d="M6 4c14 10 22 22 26 36C28 54 20 66 6 76" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><path d="M58 4C44 14 36 26 32 40c4 14 12 26 26 36" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/></symbol>
+  <symbol id="nx-quotes" viewBox="0 0 120 80"><path d="M10 4c14 10 22 22 26 36-4 14-12 26-26 36" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><path d="M110 4C96 14 88 26 84 40c4 14 12 26 26 36" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/></symbol>
+  <symbol id="nx-ai" viewBox="0 0 16 16"><path d="M8 1.5l1.6 4.2 4.4 1.3-4.4 1.3L8 12.5 6.4 8.3 2 7l4.4-1.3z" fill="currentColor"/></symbol>
+</svg>
+
+<div class="nx nx-bb">
+<div class="nx-bb-shell">
+
+  <nav class="nx-bb-nav" aria-label="Разделы">
+    <span class="nx-bb-nav-title nx-overline">Брендбук</span>
+    <ol>
+      <li><a href="#platform">Платформа</a></li>
+      <li><a href="#logo">Знак и элементы</a></li>
+      <li><a href="#color">Цвет</a></li>
+      <li><a href="#type">Типографика</a></li>
+      <li><a href="#shape">Форма</a></li>
+      <li><a href="#search">Паттерны Search</a></li>
+      <li><a href="#voice">Tone of voice</a></li>
+      <li><a href="#mascot">Маскот</a></li>
+      <li><a href="#components">Компоненты</a></li>
+      <li><a href="#tokens">Токены</a></li>
+    </ol>
+  </nav>
+
+  <main class="nx-bb-main">
+
+    <header class="nx-bb-hero">
+      <div class="nx-bb-logo">
+        <svg class="nx-bb-mark" style="font-size:var(--nexus-space-10)"><use href="#nx-mark"/></svg>
+        <span class="nx-bb-logo-word">NEXUS</span>
+        <span class="nx-bb-logo-product">Search</span>
+      </div>
+      <h1 class="nx-display-xl">Брендбук Nexus</h1>
+      <p class="nx-body-l">Расширение гайдлайна «Онлайн-академии коморбидности» на&nbsp;Nexus Search — ИИ-поиск по&nbsp;клиническим рекомендациям Минздрава РФ. Цвета и&nbsp;знак остаются, шрифты обновлены, всё описано токенами.</p>
+      <div class="nx-bb-hero-meta nx-caption">
+        <span>Этап 1 · брендбук + токены</span>
+        <span>Проект РКО</span>
+        <span>Значения — tokens/build.py</span>
+      </div>
+      <svg class="nx-bb-hero-quotes" viewBox="0 0 120 80" aria-hidden="true"><use href="#nx-quotes"/></svg>
+    </header>
+
+    <!-- 01 ============================================================ -->
+    <section class="nx-bb-section" id="platform">
+      <header>
+        <span class="nx-overline">01 · Платформа</span>
+        <h2 class="nx-display-m">Зонтик Nexus и&nbsp;главный продукт — Search</h2>
+        <p class="nx-body-l nx-bb-lead">Nexus — образовательный бренд Российского кардиологического общества (академия, мероприятия с&nbsp;НМО). Nexus Search — его главный продукт: врач задаёт вопрос и&nbsp;получает ответ из&nbsp;действующих КР со&nbsp;ссылкой на&nbsp;первоисточник.</p>
+      </header>
+
+      <div class="nx-bb-essence">
+        <span class="nx-overline">Brand essence</span>
+        <div class="nx-display-l">Уверенность в&nbsp;каждом решении — в&nbsp;один клик</div>
+        <p class="nx-body-m">Миссия: трансформировать сложные клинические рекомендации в&nbsp;мгновенный, точный и&nbsp;доступный инструмент для врача, превращая хаос информации в&nbsp;уверенность и&nbsp;контроль.</p>
+      </div>
+
+      <h3 class="nx-heading-m nx-bb-sub">Ценности</h3>
+      <div class="nx-bb-grid nx-bb-grid-auto">
+        <div class="nx-bb-card"><h3 class="nx-heading-s">Достоверность</h3><p class="nx-body-s">Каждый ответ — из официального источника, с&nbsp;его указанием.</p></div>
+        <div class="nx-bb-card"><h3 class="nx-heading-s">Скорость</h3><p class="nx-body-s">Ответ приходит мгновенно, без PDF и&nbsp;скролла.</p></div>
+        <div class="nx-bb-card"><h3 class="nx-heading-s">Простота</h3><p class="nx-body-s">Большой объём информации → простой ответ.</p></div>
+        <div class="nx-bb-card"><h3 class="nx-heading-s">Контроль</h3><p class="nx-body-s">Опора и&nbsp;уверенность; решение всегда за&nbsp;врачом.</p></div>
+        <div class="nx-bb-card"><h3 class="nx-heading-s">Доступность</h3><p class="nx-body-s">Бесплатно, с&nbsp;любого устройства, в&nbsp;любой точке.</p></div>
+      </div>
+
+      <div class="nx-bb-grid nx-bb-grid-2" style="margin-top: var(--nexus-space-4)">
+        <div class="nx-bb-card">
+          <span class="nx-overline nx-bb-muted">Personality</span>
+          <h3 class="nx-heading-m" style="margin-top: var(--nexus-space-2)">Мудрец + Маг</h3>
+          <p class="nx-body-m">Интеллектуальный, уверенный, современный. Авторитетный, но&nbsp;не&nbsp;высокомерный: говорит на&nbsp;равных, даёт инструмент, а&nbsp;не&nbsp;указывает, что делать.</p>
+        </div>
+        <div class="nx-bb-card">
+          <span class="nx-overline nx-bb-muted">Для кого</span>
+          <h3 class="nx-heading-m" style="margin-top: var(--nexus-space-2)">Практикующие врачи</h3>
+          <p class="nx-body-m">Терапевты (21,9% запросов), кардиологи, неврологи, эндокринологи, ВОП. Приём 12–15 минут, высокая цена ошибки, доверие только официальным источникам.</p>
+        </div>
+      </div>
+
+      <div class="nx-bb-note nx-body-m"><p><b>Что это значит для дизайна.</b> Спокойная светлая среда (холодные нейтральные), фирменный голубой — для акцентов и&nbsp;действий; источник и&nbsp;цитата из&nbsp;КР видны всегда; никакой «магии» и&nbsp;кричащих эффектов в&nbsp;интерфейсе ответа.</p></div>
+    </section>
+
+    <!-- 02 ============================================================ -->
+    <section class="nx-bb-section" id="logo">
+      <header>
+        <span class="nx-overline">02 · Знак и элементы</span>
+        <h2 class="nx-display-m">Знак, «кавычки», «коморбидность»</h2>
+        <p class="nx-body-l nx-bb-lead">Знак, охранное поле (1x для малых форматов, 3x для знака, 6x для логотипа) и&nbsp;минимальные размеры — без изменений по&nbsp;гайдлайну. Новое: продуктовая подпись <b>Search</b> вместо дескриптора академии.</p>
+      </header>
+
+      <div class="nx-bb-grid nx-bb-logos">
+        <figure class="nx-bb-figure">
+          <div class="nx-bb-stage nx-bb-stage--brand"><div class="nx-bb-logo"><svg class="nx-bb-mark" style="font-size:var(--nexus-space-10)"><use href="#nx-mark"/></svg><span class="nx-bb-logo-word">NEXUS</span><span class="nx-bb-logo-desc">Онлайн академия<br>коморбидности</span></div></div>
+          <figcaption class="nx-body-s">Зонтик — Nexus: на&nbsp;фирменном голубом знак тёмный (<code>on-brand</code>) или белый крупно.</figcaption>
+        </figure>
+        <figure class="nx-bb-figure">
+          <div class="nx-bb-stage nx-bb-stage--panel"><div class="nx-bb-logo"><svg class="nx-bb-mark" style="font-size:var(--nexus-space-10)"><use href="#nx-mark"/></svg><span class="nx-bb-logo-word">NEXUS</span><span class="nx-bb-logo-product">Search</span></div></div>
+          <figcaption class="nx-body-s">Продукт — Nexus Search: подпись в&nbsp;пилюле, Normalidad Wide капсом. Пишем только «Nexus Search».</figcaption>
+        </figure>
+        <figure class="nx-bb-figure">
+          <div class="nx-bb-stage nx-bb-stage--inverse"><div class="nx-bb-logo"><svg class="nx-bb-mark" style="font-size:var(--nexus-space-10)"><use href="#nx-mark"/></svg><span class="nx-bb-logo-word">NEXUS</span><span class="nx-bb-logo-product">Search</span></div></div>
+          <figcaption class="nx-body-s">На тёмном — белый. Допустимые сочетания знака и&nbsp;фона — как в&nbsp;гайдлайне (стр. 13).</figcaption>
+        </figure>
+      </div>
+
+      <div class="nx-bb-grid nx-bb-grid-2" style="margin-top: var(--nexus-space-4)">
+        <figure class="nx-bb-figure">
+          <div class="nx-bb-stage nx-bb-stage--grad"><svg style="width:180px;height:120px" viewBox="0 0 120 80" aria-hidden="true"><use href="#nx-quotes"/></svg></div>
+          <figcaption class="nx-body-s"><b>«Кавычки»</b> — знак, разведённый на&nbsp;две дуги. В&nbsp;Search это естественная рамка для цитаты из&nbsp;КР и&nbsp;для крупных цифр. Мин. размер — 30&nbsp;px.</figcaption>
+        </figure>
+        <figure class="nx-bb-figure">
+          <div class="nx-bb-stage nx-bb-stage--grad">
+            <svg class="nx-bb-comorb" viewBox="0 0 420 200" role="img" aria-label="Элемент «коморбидность»: пересекающиеся круги направлений">
+              <circle class="c" cx="110" cy="100" r="80"/><circle class="c" cx="238" cy="100" r="50"/><circle class="c" cx="333" cy="100" r="50"/>
+              <text class="l" x="110" y="104" text-anchor="middle">Кардиология</text>
+              <text class="l" x="238" y="104" text-anchor="middle">ХБП</text>
+              <text class="l" x="333" y="104" text-anchor="middle">СД 2</text>
+            </svg>
+          </div>
+          <figcaption class="nx-body-s"><b>«Коморбидность»</b> — касающиеся круги направлений (пропорции золотого сечения). Заливка <code>decor</code> / на&nbsp;градиенте <code>decor-strong</code>. В&nbsp;Search — иллюстрация «несколько КР в&nbsp;одном ответе».</figcaption>
+        </figure>
+      </div>
+      <div class="nx-bb-note nx-body-s"><p>Знак на&nbsp;этой странице — упрощённая веб-схема для макетов. В&nbsp;продакшене — только векторы из&nbsp;исходников логотипа. Пиктограммы — набор из&nbsp;гайдлайна (линейные, мин. 30&nbsp;px), цвет — один из&nbsp;акцентных или <code>brand</code>.</p></div>
+    </section>
+
+    <!-- 03 ============================================================ -->
+    <section class="nx-bb-section" id="color">
+      <header>
+        <span class="nx-overline">03 · Цвет</span>
+        <h2 class="nx-display-m">Голубой — бренд, холодные серые — среда</h2>
+        <p class="nx-body-l nx-bb-lead">Палитра гайдлайна сохранена. Для веба нейтральные — холодные серые из&nbsp;текущего Search вместо ахроматических. Компоненты используют только смысловые токены <code>--nexus-*</code>; шкалы ниже — сырьё для них.</p>
+      </header>
+
+      <div id="nx-bb-ramps"></div>
+
+      <h3 class="nx-heading-m nx-bb-sub">Почему текст на #15baed тёмный</h3>
+      <div class="nx-bb-onbrand">
+        <div class="is-white"><span class="nx-heading-m">Белый текст</span><span class="nx-body-m">Не проходит AA для обычного текста.</span><span data-contrast="on-action brand"></span></div>
+        <div class="is-dark"><span class="nx-heading-m">Текст on-brand</span><span class="nx-body-m">Глубокий тёмно-голубой из шкалы бренда.</span><span data-contrast="on-brand brand"></span></div>
+      </div>
+      <div class="nx-bb-note nx-body-m"><p>Фирменный <code>brand</code> — это фон акцентных блоков, плашек и&nbsp;кнопки «Спросить» на&nbsp;промо. Текст на&nbsp;нём — <code>on-brand</code>. Для основных кнопок интерфейса и&nbsp;ссылок, где нужен белый текст, используем более тёмный <code>action</code> (#0b7495) — белый на&nbsp;нём проходит AA.</p></div>
+
+      <h3 class="nx-heading-m nx-bb-sub">Смысловые токены</h3>
+      <p class="nx-body-m nx-bb-muted">Имена совпадают с&nbsp;теми, что уже используются на&nbsp;search.nexusacademy.ru — команде поиска достаточно подменить значения.</p>
+      <div id="nx-bb-sem"></div>
+
+      <h3 class="nx-heading-m nx-bb-sub">Контраст пар (WCAG)</h3>
+      <p class="nx-body-m nx-bb-muted">Считается в&nbsp;браузере из&nbsp;текущих значений токенов. AA ≥&nbsp;4.5 для текста, ≥&nbsp;3 для крупного (≥&nbsp;24&nbsp;px) и&nbsp;иконок.</p>
+      <div class="nx-bb-pairs" id="nx-bb-pairs"></div>
+      <div class="nx-bb-note nx-body-s"><p>Акценты <code>decor-coral / mint / sun</code> и&nbsp;светлые голубые — только для пиктограмм, инфографики и&nbsp;декора, не&nbsp;для текста. Для статусов текстом есть пары <code>*-text</code> на&nbsp;<code>*-bg</code>.</p></div>
+    </section>
+
+    <!-- 04 ============================================================ -->
+    <section class="nx-bb-section" id="type">
+      <header>
+        <span class="nx-overline">04 · Типографика</span>
+        <h2 class="nx-display-m">Normalidad Wide для акцента, Onest для всего остального</h2>
+        <p class="nx-body-l nx-bb-lead">Circle и&nbsp;Tabia из&nbsp;старого гайдлайна заменены — слишком декоративны для медицинского интерфейса. Шрифт задаётся в&nbsp;одном месте — <code>FONTS</code> в&nbsp;<code>tokens/build.py</code>.</p>
+      </header>
+
+      <div class="nx-bb-fonts">
+        <div class="nx-bb-card">
+          <span class="nx-overline nx-bb-muted">Акцентный · --nexus-font-display</span>
+          <div class="nx-bb-font-sample is-display">Аа 12</div>
+          <h3 class="nx-heading-m">Normalidad Wide</h3>
+          <p class="nx-body-s nx-bb-alpha" style="font-family: var(--nexus-font-display)">АБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЭЮЯ 0123456789</p>
+          <p class="nx-body-s">Платный (CSTM Fonts). H1, крупные цифры, надписи капсом, логотип.</p>
+          <span class="nx-bb-status" id="nx-bb-font-status"></span>
+        </div>
+        <div class="nx-bb-card">
+          <span class="nx-overline nx-bb-muted">Основной · --nexus-font-body</span>
+          <div class="nx-bb-font-sample is-body">Аа 12</div>
+          <h3 class="nx-heading-m">Onest</h3>
+          <p class="nx-body-s nx-bb-alpha">АБВГДЕЖЗИЙКЛМНОПРСТУФХЦЧШЩЭЮЯ 0123456789</p>
+          <p class="nx-body-s">Бесплатный (Google Fonts), 400/500/600/700. Текст ответов, интерфейс, подзаголовки.</p>
+        </div>
+      </div>
+
+      <h3 class="nx-heading-m nx-bb-sub">Шкала стилей</h3>
+      <p class="nx-body-m nx-bb-muted">Класс <code>.nx-{стиль}</code> или переменная <code>font: var(--nexus-type-{стиль})</code>. Акцентные стили плавно уменьшаются к&nbsp;375&nbsp;px — ширина Normalidad иначе ломает строки на&nbsp;телефоне. Размер справа — текущий, при этой ширине окна.</p>
+      <div class="nx-bb-scale" id="nx-bb-scale"></div>
+
+      <h3 class="nx-heading-m nx-bb-sub">Правила</h3>
+      <div class="nx-bb-dd">
+        <div class="is-do"><h4 class="nx-heading-s">Normalidad Wide — можно</h4><ul class="nx-body-s">
+          <li>Короткие строки: H1 до ~6 слов, цифры («30+ КР»), надписи капсом.</li>
+          <li>Один акцентный стиль на экран-блок; рядом — Onest.</li>
+          <li>Только 400, разрядка из&nbsp;токена; overline — капсом с&nbsp;разрядкой 0.14em.</li>
+        </ul></div>
+        <div class="is-dont"><h4 class="nx-heading-s">Normalidad Wide — нельзя</h4><ul class="nx-body-s">
+          <li>Абзацы, ответы ИИ, цитаты из КР, кнопки, формы, таблицы.</li>
+          <li>Заголовки в&nbsp;2+ строки на&nbsp;мобильном — переходим на&nbsp;<code>nx-heading-l</code>.</li>
+          <li>Капс длиннее 3–4 слов, полужирные начертания в&nbsp;вебе.</li>
+        </ul></div>
+      </div>
+    </section>
+
+    <!-- 05 ============================================================ -->
+    <section class="nx-bb-section" id="shape">
+      <header>
+        <span class="nx-overline">05 · Форма</span>
+        <h2 class="nx-display-m">Скругления, отступы, тени, градиенты</h2>
+        <p class="nx-body-l nx-bb-lead">Мягкие крупные скругления перекликаются с&nbsp;кругами «коморбидности». Отступы — шаг 4&nbsp;px. Тени холодные и&nbsp;едва заметные.</p>
+      </header>
+      <h3 class="nx-heading-m nx-bb-sub">Скругления</h3>
+      <div class="nx-bb-radius" id="nx-bb-radius"></div>
+      <h3 class="nx-heading-m nx-bb-sub">Отступы</h3>
+      <div class="nx-bb-space" id="nx-bb-space"></div>
+      <h3 class="nx-heading-m nx-bb-sub">Тени</h3>
+      <div class="nx-bb-shadows" id="nx-bb-shadows"></div>
+      <h3 class="nx-heading-m nx-bb-sub">Градиенты</h3>
+      <p class="nx-body-m nx-bb-muted">По гайдлайну фирменный градиент строится из&nbsp;#15baed и&nbsp;#009fe3, линейный или радиальный, в&nbsp;любом направлении. <code>aurora</code> — декоративный, только для промо, не&nbsp;под текстом.</p>
+      <div class="nx-bb-grads" id="nx-bb-grads"></div>
+    </section>
+
+    <!-- 06 ============================================================ -->
+    <section class="nx-bb-section" id="search">
+      <header>
+        <span class="nx-overline">06 · Паттерны Search</span>
+        <h2 class="nx-display-m">Источник всегда на виду</h2>
+        <p class="nx-body-l nx-bb-lead">Ценность ответа — в&nbsp;первоисточнике. Три обязательных элемента: плашка источника, цитата из&nbsp;КР и&nbsp;дисклеймер ИИ.</p>
+      </header>
+
+      <div class="nx-bb-demo">
+        <div class="nx-bb-searchbar"><span class="nx-body-m">Антикоагулянт при ФП и ХБП 4 стадии</span><button class="nx-bb-btn nx-bb-btn--brand" type="button">Найти</button></div>
+        <article class="nx-bb-answer">
+          <span class="nx-overline nx-bb-muted">Ответ</span>
+          <p class="nx-body-m">При ФП и&nbsp;КлКр 15–29&nbsp;мл/мин допустимы апиксабан, ривароксабан и&nbsp;эдоксабан в&nbsp;сниженных дозах <a class="nx-bb-src" href="#search">КР 382 · 5.3</a>; дабигатран противопоказан <a class="nx-bb-src" href="#search">КР 469 · 3.1</a>.</p>
+          <blockquote class="nx-bb-quote nx-body-m">«Пациентам с&nbsp;ФП и&nbsp;КлКр 15–29&nbsp;мл/мин рекомендуется…»<footer>Фибрилляция и трепетание предсердий · КР 382 · раздел 5.3 · УУР A, УДД 2</footer></blockquote>
+          <div class="nx-bb-srcs">
+            <div class="nx-bb-srccard"><span class="nx-body-s"><b>Фибрилляция и трепетание предсердий</b></span><small>КР 382 · Минздрав РФ · 2024 · действующая</small></div>
+            <div class="nx-bb-srccard"><span class="nx-body-s"><b>Хроническая болезнь почек</b></span><small>КР 469 · Минздрав РФ · 2024 · действующая</small></div>
+          </div>
+          <div class="nx-bb-disclaimer"><svg aria-hidden="true"><use href="#nx-ai"/></svg><span>Ответ сформирован ИИ на&nbsp;основе клинических рекомендаций Минздрава РФ. Решение принимает врач — сверяйтесь с&nbsp;первоисточником.</span></div>
+        </article>
+        <span class="nx-caption nx-bb-muted">Пример для демонстрации визуальных правил, не клиническая информация.</span>
+      </div>
+
+      <div class="nx-bb-grid nx-bb-grid-3" style="margin-top: var(--nexus-space-6)">
+        <div class="nx-bb-card"><h3 class="nx-heading-s">Плашка источника</h3><ul class="nx-bb-spec nx-body-s">
+          <li>Сразу после утверждения, в строке, не в&nbsp;сноске.</li>
+          <li><code>source-bg</code> / <code>source-text</code>, при наведении <code>source-hover</code>; радиус <code>chip</code>; стиль <code>nx-source</code>.</li>
+          <li>Формат: «КР {номер} · {раздел}». Ведёт к&nbsp;разделу документа.</li>
+        </ul></div>
+        <div class="nx-bb-card"><h3 class="nx-heading-s">Цитата из КР</h3><ul class="nx-bb-spec nx-body-s">
+          <li>Дословно, в&nbsp;«ёлочках», Onest — никогда не&nbsp;Normalidad.</li>
+          <li>Фон <code>quote-bg</code>, полоса 3&nbsp;px <code>quote-bar</code>.</li>
+          <li>Подпись: название КР · номер · раздел · УУР/УДД.</li>
+        </ul></div>
+        <div class="nx-bb-card"><h3 class="nx-heading-s">Дисклеймер ИИ</h3><ul class="nx-bb-spec nx-body-s">
+          <li>Под каждым ответом, <code>nx-caption</code>, цвет <code>disclaimer-text</code>.</li>
+          <li>Спокойно, без тревожных цветов и&nbsp;иконок-предупреждений.</li>
+          <li>Говорит, что решение за&nbsp;врачом, — это часть tone of voice.</li>
+        </ul></div>
+      </div>
+    </section>
+
+    <!-- 07 ============================================================ -->
+    <section class="nx-bb-section" id="voice">
+      <header>
+        <span class="nx-overline">07 · Tone of voice</span>
+        <h2 class="nx-display-m">Эксперт, а не учитель</h2>
+        <p class="nx-body-l nx-bb-lead">Говорим на&nbsp;равных с&nbsp;врачом: живо, точно, без канцелярита и&nbsp;без обещаний «магии».</p>
+      </header>
+
+      <table class="nx-bb-table">
+        <thead><tr><th>Принцип</th><th>Почему</th><th>Так</th><th>Не так</th></tr></thead>
+        <tbody>
+          <tr><td>Достоверность без сухости и канцелярита</td><td data-h="Почему">Опираемся на факты, но говорим живо и по-человечески.</td><td data-h="Так" class="do">Получите ответ в один клик</td><td data-h="Не так" class="dont">Сервис предоставляет доступ к документам</td></tr>
+          <tr><td>Простота без упрощения</td><td data-h="Почему">Делаем сложное понятным, уважаем интеллект врача.</td><td data-h="Так" class="do">Помогает найти информацию, решение остаётся за врачом</td><td data-h="Не так" class="dont">ИИ всё сделает за вас</td></tr>
+          <tr><td>Уверенность без высокомерия</td><td data-h="Почему">Nexus Search — эксперт, но не учитель.</td><td data-h="Так" class="do">Мы даём инструмент</td><td data-h="Не так" class="dont">Мы научим вас</td></tr>
+        </tbody>
+      </table>
+
+      <h3 class="nx-heading-m nx-bb-sub">Лексика</h3>
+      <div class="nx-bb-dd">
+        <div class="is-do"><h4 class="nx-heading-s">Говорим</h4><ul class="nx-body-m">
+          <li><b>Nexus Search</b></li>
+          <li>«клинреки», «нозология», «МНН»</li>
+          <li>«проверить», «найти», «свериться», «подтвердить»</li>
+          <li>«мгновенно», «в один клик»</li>
+          <li>Глаголы действия: «проверьте», «найдите», «спросите», «получите»</li>
+          <li>«уверенность», «контроль», «опора»</li>
+        </ul></div>
+        <div class="is-dont"><h4 class="nx-heading-s">Не говорим</h4><ul class="nx-body-m">
+          <li class="nx-bb-strike">Nexus поиск, Nexus AI, Nexus ИИ, «спросите AI»</li>
+          <li class="nx-bb-strike">«таблетки», «болезни», «подбор схемы лечения»</li>
+          <li class="nx-bb-strike">«подобрать», «назначить», «посоветовать»</li>
+          <li class="nx-bb-strike">«быстро», «оперативно», «за 5 секунд»</li>
+          <li class="nx-bb-strike">«будет предоставлен», «является», «сервис позволяет»</li>
+          <li class="nx-bb-strike">«суперсила», «магия»</li>
+        </ul></div>
+      </div>
+    </section>
+
+    <!-- 08 ============================================================ -->
+    <section class="nx-bb-section" id="mascot">
+      <header>
+        <span class="nx-overline">08 · Маскот</span>
+        <h2 class="nx-display-m">Раздел в работе</h2>
+        <p class="nx-body-l nx-bb-lead">Характер задан в&nbsp;позиционировании; визуал, позы и&nbsp;правила размещения добавим после утверждения персонажа.</p>
+      </header>
+      <div class="nx-bb-mascot">
+        <div class="nx-bb-mascot-ph nx-body-s">Здесь будет маскот<br>с указкой</div>
+        <div class="nx-bb-grid nx-bb-grid-2">
+          <div class="nx-bb-card"><h3 class="nx-heading-s">Уверенный</h3><p class="nx-body-s">Не сомневается: если показывает — это факт из официального документа. Указка — уверенное указание, а не робкое предложение.</p></div>
+          <div class="nx-bb-card"><h3 class="nx-heading-s">Доброжелательный</h3><p class="nx-body-s">Помощник, а не строгий учитель. Улыбка располагает к доверию.</p></div>
+          <div class="nx-bb-card"><h3 class="nx-heading-s">Остроумный</h3><p class="nx-body-s">Схватывает суть, отвечает метко. Лёгкая ирония над сложностью: «Это только кажется трудным».</p></div>
+          <div class="nx-bb-card"><h3 class="nx-heading-s">Прогрессивный</h3><p class="nx-body-s">Рождён в эпоху ИИ, но голос человечный — мост между сложной системой и врачом.</p></div>
+        </div>
+      </div>
+      <div class="nx-bb-note nx-body-s"><p>Где маскот уместен: онбординг, пустые состояния, промо, соцсети. Где нет: рядом с&nbsp;ответом и&nbsp;цитатой из&nbsp;КР — там только источник.</p></div>
+    </section>
+
+    <!-- 09 ============================================================ -->
+    <section class="nx-bb-section" id="components">
+      <header>
+        <span class="nx-overline">09 · Компоненты</span>
+        <h2 class="nx-display-m">Живые компоненты из nx.css</h2>
+        <p class="nx-body-l nx-bb-lead">Ниже — не картинки, а&nbsp;настоящие классы из&nbsp;<code>components/nx.css</code>, на&nbsp;которых собран лендинг Nexus Search. Каталог — <code>components/README.md</code>.</p>
+      </header>
+
+      <h3 class="nx-heading-m nx-bb-sub">Кнопки</h3>
+      <div class="nx-bb-row">
+        <button class="nx-btn nx-btn--primary" type="button">Задать вопрос</button>
+        <button class="nx-btn nx-btn--brand" type="button">Попробовать</button>
+        <button class="nx-btn nx-btn--secondary" type="button">Как это работает</button>
+        <span class="nx-bb-ondark"><button class="nx-btn nx-btn--light" type="button">На тёмном</button></span>
+      </div>
+      <div class="nx-bb-row" style="margin-top: var(--nexus-space-3)">
+        <button class="nx-btn nx-btn--primary nx-btn--lg" type="button">--lg</button>
+        <button class="nx-btn nx-btn--secondary nx-btn--sm" type="button">--sm</button>
+      </div>
+      <p class="nx-body-s nx-bb-muted" style="margin-top: var(--nexus-space-3)"><code>primary</code> — основное действие интерфейса (белый на&nbsp;<code>action</code>). <code>brand</code> — промо-акцент (тёмный <code>on-brand</code> на&nbsp;фирменном голубом). Одна <code>brand</code>-кнопка на&nbsp;экран.</p>
+
+      <h3 class="nx-heading-m nx-bb-sub">Карточка ответа</h3>
+      <div class="nx-bb-grid nx-bb-grid-2">
+        <div class="nx-card nx-card--raised nx-answer">
+          <div class="nx-search">
+            <svg class="nx-search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <span class="nx-search__text">Антикоагулянт при ФП и ХБП 4 стадии?</span>
+            <span class="nx-search__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+          <p class="nx-answer__meta">Ответ · по 2 документам</p>
+          <p class="nx-answer__body">При КлКр 15–29&nbsp;мл/мин допустимы апиксабан или ривароксабан в&nbsp;сниженных дозах; дабигатран не&nbsp;рекомендован.</p>
+          <blockquote class="nx-quote">«…у&nbsp;пациентов с&nbsp;ФП и&nbsp;КлКр 15–29&nbsp;мл/мин рекомендуется…»</blockquote>
+          <div class="nx-sources"><span class="nx-source"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg>КР «ФП и ТП» · с. 47</span><span class="nx-source"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg>КР «ХБП» · с. 112</span></div>
+          <p class="nx-disclaimer">Ответ сформирован ИИ на&nbsp;основе КР Минздрава РФ. Решение принимает врач.</p>
+        </div>
+        <div class="nx-bb-card">
+          <h3 class="nx-heading-s">Состав</h3>
+          <ul class="nx-bb-spec nx-body-s">
+            <li><code>nx-search</code> — строка вопроса</li>
+            <li><code>nx-answer__meta</code> / <code>__body</code> — шапка и&nbsp;текст ответа</li>
+            <li><code>nx-quote</code> — цитата из&nbsp;КР</li>
+            <li><code>nx-sources</code> + <code>nx-source</code> — ссылки на&nbsp;документы</li>
+            <li><code>nx-disclaimer</code> — дисклеймер ИИ</li>
+          </ul>
+          <h3 class="nx-heading-s" style="margin-top: var(--nexus-space-6)">Метка-сноска</h3>
+          <div class="nx-bb-row" style="margin-top: var(--nexus-space-2)">
+            <span class="nx-callout nx-bb-pin"><span class="nx-callout__pin" style="left:0; top:0">1</span></span>
+            <span class="nx-callout nx-bb-pin"><span class="nx-callout__pin" style="left:0; top:0">2</span></span>
+            <span class="nx-body-s"><code>nx-callout__pin</code>: <code>marker</code> + <code>on-marker</code>, <span data-contrast="on-marker marker"></span></span>
+          </div>
+          <p class="nx-body-s nx-bb-muted" style="margin-top: var(--nexus-space-2)">Нумерует части ответа при разборе. Коралл темнее акцентного (#f35e6c), чтобы белая цифра читалась. На&nbsp;мобильном скрыта.</p>
+        </div>
+      </div>
+
+      <h3 class="nx-heading-m nx-bb-sub">Цифры, шаги, боли, доверие</h3>
+      <div class="nx-bb-grid nx-bb-grid-3">
+        <div class="nx-stat"><p class="nx-stat__num">1 клик</p><p class="nx-stat__label">до ответа из клинреков</p></div>
+        <div class="nx-card"><div class="nx-step"><span class="nx-step__num">1</span><p class="nx-heading-s">Спросите</p><p class="nx-body-s nx-bb-muted">Вопрос своими словами, как коллеге.</p></div></div>
+        <article class="nx-card nx-pain"><p class="nx-pain__quote">«Я&nbsp;не&nbsp;успеваю»</p><p class="nx-pain__fact">Проверить дозировку — значит открыть PDF и&nbsp;искать раздел.</p><p class="nx-pain__fix"><b>Nexus Search:</b> ответ сразу.</p></article>
+      </div>
+      <div class="nx-bb-row" style="margin-top: var(--nexus-space-4)">
+        <p class="nx-badge"><span class="nx-dot"></span>Проект Российского кардиологического общества</p>
+        <div class="nx-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg><p class="nx-body-s"><b>Только действующие КР</b> Минздрава РФ</p></div>
+      </div>
+    </section>
+
+    <!-- 10 ============================================================ -->
+    <section class="nx-bb-section" id="tokens">
+      <header>
+        <span class="nx-overline">10 · Токены</span>
+        <h2 class="nx-display-m">Одна правка — весь сайт</h2>
+        <p class="nx-body-l nx-bb-lead">Значения живут в&nbsp;<code>tokens/build.py</code>. Сборка выдаёт <code>tokens.css</code> (переменные для сайта и&nbsp;Tilda) и&nbsp;<code>tokens.json</code> (W3C DTCG / Tokens Studio для Figma). Эта страница сама читает токены — поменяйте значение и&nbsp;сохраните.</p>
+      </header>
+<pre class="nx-bb-pre">python3 dev/serve.py          # http://localhost:4321/brandbook/ — пересборка и перезагрузка при сохранении
+python3 -I tokens/build.py    # ручная сборка + отчёт о контрасте
+
+.nx-card { background: var(--nexus-panel); border-radius: var(--nexus-radius-panel); }
+.nx-card h3 { font: var(--nexus-type-heading-m); color: var(--nexus-text-strong); }</pre>
+      <div class="nx-bb-grid nx-bb-grid-3" style="margin-top: var(--nexus-space-4)">
+        <div class="nx-bb-card"><h3 class="nx-heading-s">Примитивы</h3><p class="nx-body-s"><code>--color-blue-500</code> и т.&nbsp;п. Только для смысловых токенов, в&nbsp;компонентах не&nbsp;используем.</p></div>
+        <div class="nx-bb-card"><h3 class="nx-heading-s">Смысловые</h3><p class="nx-body-s"><code>--nexus-*</code> + <code>-rgb</code>-тройки для прозрачности: <code>rgb(var(--nexus-brand-rgb) / .3)</code>.</p></div>
+        <div class="nx-bb-card"><h3 class="nx-heading-s">Tilda</h3><p class="nx-body-s">tokens.css + fonts.css + nx.css — первым блоком T123 или в&nbsp;«HTML-код в&nbsp;HEAD». Всё под <code>.nx</code>.</p></div>
+      </div>
+      <footer class="nx-bb-foot nx-caption">Nexus · проект Российского кардиологического общества · брендбук v0.1 (этап 1). Источники: NEXUS Guideline, Nexus Search — позиционирование.</footer>
+    </section>
+
+  </main>
+</div>
+</div>
+
+<script>
+(() => {
+  const root = document.querySelector('.nx-bb');
+  const $ = (s) => root.querySelector(s);
+  const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+
+  // --- color math on computed values (so it always reflects current tokens.css)
+  const probe = el('i'); probe.style.display = 'none'; root.appendChild(probe);
+  const resolve = (v) => { probe.style.color = ''; probe.style.color = v; const m = getComputedStyle(probe).color.match(/[\d.]+/g); return m ? m.slice(0, 3).map(Number) : [0, 0, 0]; };
+  const lum = ([r, g, b]) => { const c = (v) => (v /= 255) <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; return .2126 * c(r) + .7152 * c(g) + .0722 * c(b); };
+  const contrast = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + .05) / (y + .05); };
+  const hex = (rgb) => '#' + rgb.map((v) => v.toString(16).padStart(2, '0')).join('');
+  const badge = (c) => { const cls = c >= 4.5 ? 'ok' : c >= 3 ? 'lg' : 'bad'; const t = c >= 7 ? 'AAA' : c >= 4.5 ? 'AA' : c >= 3 ? 'AA крупный' : 'не проходит'; return `<span class="nx-bb-badge nx-bb-badge--${cls}">${c.toFixed(2)} · ${t}</span>`; };
+
+  const RAMP_INFO = {
+    blue: ['Фирменный голубой', 'Основной цвет айдентики #15baed (500) и оттенки из гайдлайна; 600 — «тёмно-голубой».', '500'],
+    slate: ['Холодные нейтральные', 'Из текущего Search: фоны, текст, границы.', null],
+    coral: ['Акцент · коралловый', 'Пиктограммы, инфографика; 700 — текст ошибок.', '500'],
+    mint: ['Акцент · мятный', 'Пиктограммы, инфографика; 700 — текст успеха.', '500'],
+    sun: ['Акцент · солнечный', 'Пиктограммы, инфографика; 700 — текст предупреждений.', '500'],
+    extra: ['Вспомогательные', 'azure — для фирменного градиента; orchid, apricot — декоративный градиент aurora.', null],
+    gray: ['Ахроматический', 'Из гайдлайна — для печати и монохромных носителей, не для веба.', '500'],
+  };
+  const PAIRS = [['text', 'canvas'], ['text-secondary', 'canvas'], ['text-muted', 'panel'], ['on-action', 'action'], ['link', 'panel'], ['on-brand', 'brand'], ['on-action', 'brand'], ['accent-text', 'accent'], ['source-text', 'source-bg'], ['success-text', 'success-bg'], ['danger-text', 'danger-bg'], ['warning-text', 'warning-bg'], ['info-text', 'info-bg'], ['on-inverse', 'inverse'], ['on-marker', 'marker'], ['disclaimer-text', 'canvas'], ['decor-coral', 'panel']];
+
+  function render(t) {
+    // ramps
+    const ramps = $('#nx-bb-ramps'); ramps.innerHTML = '';
+    // single-swatch primitives (azure, orchid, apricot…) are shown together as one row
+    const singles = Object.keys(t.color).filter((g) => Object.keys(t.color[g]).length === 1);
+    const rampGroups = Object.keys(t.color).filter((g) => !singles.includes(g)).map((g) => [g, Object.keys(t.color[g]).sort((a, b) => a - b).map((s) => [g, s])]);
+    rampGroups.splice(rampGroups.findIndex(([g]) => g === 'gray'), 0, ['extra', singles.flatMap((g) => Object.keys(t.color[g]).map((s) => [g, s]))]);
+    for (const [g, cells] of rampGroups) {
+      const [name, note, key] = RAMP_INFO[g] || [g, '', null];
+      ramps.appendChild(el('div', 'nx-bb-ramp-label', `<h3 class="nx-heading-s">${name} <code>${g}</code></h3><span class="nx-body-s nx-bb-muted">${note}</span>`));
+      const row = el('div', 'nx-bb-ramp');
+      cells.forEach(([g, s]) => {
+        const v = `var(--color-${g}-${s})`, rgb = resolve(v);
+        const fg = contrast(rgb, [255, 255, 255]) >= contrast(rgb, [16, 26, 35]) ? 'var(--color-slate-0)' : 'var(--color-slate-900)';
+        const c = el('div', 'nx-bb-ramp-cell' + (s === key ? ' is-key' : ''), `<b>${g === 'extra' || singles.includes(g) ? g : s}</b><span>${hex(rgb)}</span>`);
+        c.style.background = v; c.style.color = fg; row.appendChild(c);
+      });
+      ramps.appendChild(row);
+    }
+    // semantic
+    const sem = $('#nx-bb-sem'); sem.innerHTML = '';
+    const groups = { 'Поверхности': [], 'Текст': [], 'Границы': [], 'Действия и бренд': [], 'Статусы': [], 'Search': [], 'Декор': [] };
+    for (const [k, v] of Object.entries(t.nexus.color)) {
+      const g = /^(canvas|panel|elevated|subtle|hover|inverse|overlay|shadow)$/.test(k) ? 'Поверхности'
+        : /^(text|on-inverse)/.test(k) ? 'Текст' : /^border/.test(k) ? 'Границы'
+        : /^(success|danger|warning|info)/.test(k) ? 'Статусы' : /^(source|quote|disclaimer|marker|on-marker)/.test(k) ? 'Search'
+        : /^decor/.test(k) ? 'Декор' : 'Действия и бренд';
+      groups[g].push([k, v.$value.replace(/[{}]|color\./g, '')]);
+    }
+    for (const [g, items] of Object.entries(groups)) {
+      if (!items.length) continue;
+      sem.appendChild(el('h4', 'nx-heading-s nx-bb-sub', g)).style.marginTop = 'var(--nexus-space-6)';
+      const grid = el('div', 'nx-bb-sem');
+      for (const [k, ref] of items) {
+        const it = el('div', 'nx-bb-sem-item', `<span class="nx-bb-sem-chip" style="background:var(--nexus-${k})"></span><div><code>--nexus-${k}</code><small>${ref} · ${hex(resolve(`var(--nexus-${k})`))}</small></div>`);
+        grid.appendChild(it);
+      }
+      sem.appendChild(grid);
+    }
+    // pairs
+    const pairs = $('#nx-bb-pairs'); pairs.innerHTML = '';
+    for (const [fg, bg] of PAIRS) {
+      if (!t.nexus.color[fg] || !t.nexus.color[bg]) continue;
+      const c = contrast(resolve(`var(--nexus-${fg})`), resolve(`var(--nexus-${bg})`));
+      const p = el('div', 'nx-bb-pair', `<div class="nx-bb-pair-head"><span class="nx-heading-s">Аа Текст</span>${badge(c)}</div><span class="nx-caption"><code>${fg}</code> на <code>${bg}</code></span>`);
+      p.style.background = `var(--nexus-${bg})`; p.style.color = `var(--nexus-${fg})`; pairs.appendChild(p);
+    }
+    root.querySelectorAll('[data-contrast]').forEach((n) => { const [f, b] = n.dataset.contrast.split(' '); n.innerHTML = badge(contrast(resolve(`var(--nexus-${f})`), resolve(`var(--nexus-${b})`))); });
+    // type scale
+    const SAMPLES = { display: 'Ответ из КР', number: '30+ КР', overline: 'Nexus Search', source: 'КР 382 · раздел 5.3', caption: 'Ответ сформирован ИИ на основе КР Минздрава РФ', body: 'Пациентам с ФП и КлКр 15–29 мл/мин рекомендуется…', heading: 'Антикоагулянты при ХБП' };
+    const scale = $('#nx-bb-scale'); scale.innerHTML = '';
+    for (const [k, v] of Object.entries(t.nexus.type)) {
+      const fam = v.$value.fontFamily.replace(/[{}]|nexus\.font\./g, '');
+      const sample = SAMPLES[k.split('-')[0]] || SAMPLES.body;
+      const row = el('div', 'nx-bb-scale-row', `<div class="meta"><code>.nx-${k}</code><small class="js-m"></small></div><div class="sample nx-${k}">${sample}</div>`);
+      scale.appendChild(row);
+      const cs = getComputedStyle(row.querySelector('.sample'));
+      row.querySelector('.js-m').textContent = `${fam === 'display' ? 'Normalidad Wide' : fam === 'body' ? 'Onest' : 'mono'} · ${Math.round(parseFloat(cs.fontSize))} px · ${v.$value.fontWeight}${v.$value.fontSize !== Math.round(parseFloat(cs.fontSize)) + 'px' ? ' · до ' + v.$value.fontSize : ''}`;
+    }
+    // shape
+    const rad = $('#nx-bb-radius'); rad.innerHTML = '';
+    for (const k of Object.keys(t.nexus.radius)) { const d = el('div', '', `<i style="border-radius:var(--nexus-radius-${k})"></i><code>radius-${k}</code><small class="nx-caption nx-bb-muted">${t.nexus.radius[k].$value}</small>`); rad.appendChild(d); }
+    const sp = $('#nx-bb-space'); sp.innerHTML = '';
+    for (const k of Object.keys(t.nexus.space).sort((a, b) => a - b)) { if (k === '0') continue; sp.appendChild(el('div', '', `<code>space-${k}</code><i style="width:var(--nexus-space-${k})"></i>`)).lastChild.title = t.nexus.space[k].$value; }
+    const sh = $('#nx-bb-shadows'); sh.innerHTML = '';
+    for (const k of Object.keys(t.nexus.shadow)) sh.appendChild(el('div', '', `<code>shadow-${k}</code>`)).style.boxShadow = `var(--nexus-shadow-${k})`;
+    const gr = $('#nx-bb-grads'); gr.innerHTML = '';
+    for (const k of Object.keys(t.nexus.gradient)) gr.appendChild(el('figure', '', `<i style="background:var(--nexus-gradient-${k}), var(--nexus-canvas)"></i><code>gradient-${k}</code>`));
+  }
+
+  // Normalidad availability
+  const fontStatus = () => {
+    const n = $('#nx-bb-font-status');
+    document.fonts.load('400 24px "Normalidad Wide"').then((f) => f.length, () => 0).then((ok) => {
+      n.innerHTML = ok ? '<span class="nx-bb-badge nx-bb-badge--ok">Шрифт подключён</span>'
+        : '<span class="nx-bb-badge nx-bb-badge--lg">Лицензии пока нет — показан запасной Onest</span>';
+    });
+  };
+
+  const load = () => fetch('../assets/tokens.json', { cache: 'no-store' }).then((r) => r.json()).then(render).catch((e) => console.warn('[brandbook] tokens.json', e));
+  const tokensLink = document.querySelector('link[href*="tokens.css"]');
+  // dev/live.js hot-swaps CSS without reloading: re-read tokens when the new tokens.css lands
+  new MutationObserver(() => tokensLink.addEventListener('load', load, { once: true })).observe(tokensLink, { attributes: true, attributeFilter: ['href'] });
+  document.fonts.ready.then(() => { load(); fontStatus(); });
+
+  // nav highlight
+  const links = [...root.querySelectorAll('.nx-bb-nav a')];
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) links.forEach((a) => a.classList.toggle('is-active', a.hash === '#' + e.target.id)); }), { rootMargin: '-30% 0px -60% 0px' });
+  root.querySelectorAll('.nx-bb-section').forEach((s) => io.observe(s));
+})();
+</script>
+
+</body>
+</html>

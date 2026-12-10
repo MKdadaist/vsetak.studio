@@ -1,0 +1,23 @@
+/* Nexus fonts.
+   Onest — free (Google Fonts).
+   Normalidad Wide — paid (CSTM Fonts / type.today). Until the licence is bought:
+     - if the font is installed on this machine, local() picks it up;
+     - otherwise put licensed woff2 files into /fonts/ with the names below;
+     - with neither, --nexus-font-display falls back to Onest. */
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap');
+
+@font-face {
+  font-family: 'Normalidad Wide';
+  src: local('Normalidad Wide'), local('NormalidadWide-Regular');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Normalidad Wide';
+  src: local('Normalidad Wide Medium'), local('NormalidadWide-Medium');
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Normalidad Wide';
+  src: local('Normalidad Wide Bold'), local('NormalidadWide-Bold');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
