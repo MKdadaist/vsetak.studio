@@ -1,127 +1,263 @@
 <!doctype html>
 <html lang="ru">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>PubMed — анализ интерфейса · Всё так</title>
+<title>Атлас PubMed — анализ интерфейса · Всё так</title>
+<meta name="description" content="Разбор интерфейса пространственной карты публикаций «Атлас PubMed»: фильтры, шкала времени, переход к источнику, подборка, цветовая система и приоритеты доработки.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600&display=swap">
 <style>
 *{box-sizing:border-box}
+:root{--r:#087fc0;--l:#cdd5dc;--g:#69717a;--ink:#202124}
 body{
-  --r:#087fc0;--l:#cdd5dc;
-  background:#fff;color:#202124;color-scheme:light;
+  background:#fff;color:var(--ink);color-scheme:light;
   margin:auto;width:90%;max-width:1380px;
-  font:16px/1.6 "SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;
+  font:400 16px/1.6 "IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
 }
-header,footer{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:20px 0;border-bottom:1px solid}
-header a,footer a:first-child{font:bold 23px monospace;letter-spacing:-.08em}
-header span{font-size:13px;line-height:1.45;text-transform:uppercase;letter-spacing:.045em;color:#69717a}
-time{font-size:13px;color:#69717a;white-space:nowrap}
 a{color:inherit;text-decoration:none}
-a:hover,i{color:var(--r)}
+a:hover{color:var(--r)}
 
-.cover{padding:6vw 0 5vw;border-bottom:1px solid}
-h1{
-  font-family:Menlo,Consolas,"Liberation Mono",monospace;
-  font-size:clamp(54px,9.5vw,136px);line-height:.92;letter-spacing:-.055em;
-  font-weight:500;margin:0 0 0 -.055em;
-}
-h1 .sub{display:block;font-size:.4em;letter-spacing:-.035em;line-height:1.05;margin-top:.18em;color:#69717a}
-h1 .arrow{font-size:.34em;vertical-align:.62em;letter-spacing:0;color:var(--r)}
-h1 a:hover .arrow{color:#202124}
+/* ---- шапка ---- */
+header{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:20px 0;border-bottom:1px solid var(--ink)}
+.wordmark{font-size:22px;font-weight:600;letter-spacing:-.07em}
+.tag{font-size:12px;line-height:1.5;text-transform:uppercase;letter-spacing:.06em;color:var(--g)}
+time{font-size:12px;letter-spacing:.04em;color:var(--g);white-space:nowrap}
 
-.lead{font-size:clamp(18px,1.65vw,24px);line-height:1.44;letter-spacing:-.04em;padding:40px 0 0;max-width:34em}
-article{max-width:860px;padding-top:8px}
+/* ---- титул ---- */
+.cover{padding:clamp(44px,6vw,86px) 0 clamp(34px,4.5vw,58px);border-bottom:1px solid var(--ink)}
+h1{font-size:clamp(46px,9vw,124px);line-height:.94;letter-spacing:-.06em;font-weight:600;margin:0}
+h1 .arrow{font-size:.3em;vertical-align:.7em;letter-spacing:0;color:var(--r)}
+h1 a:hover .arrow{color:var(--ink)}
+h1 .sub{display:block;font-size:.4em;font-weight:300;letter-spacing:-.04em;line-height:1.08;margin-top:.2em;color:var(--g)}
+.meta{margin:26px 0 0;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--g)}
+.meta a{border-bottom:1px solid var(--l);padding-bottom:2px}
+.meta a:hover{border-color:var(--r)}
+
+/* ---- сетка ---- */
+.grid{display:grid;grid-template-columns:27% 1fr;gap:6%;padding:44px 0 0}
+aside{position:sticky;top:18px;align-self:start;max-height:94vh;overflow:auto}
+aside b{display:block;font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.07em;color:var(--g);margin:0 0 12px}
+nav a{display:flex;gap:1em;font-size:13px;line-height:1.35;padding:4px 0}
+nav a i{font-style:normal;color:var(--r);flex:none;font-variant-numeric:tabular-nums}
+nav a:hover i{color:var(--ink)}
+article{max-width:800px;min-width:0}
+
+/* ---- текст ---- */
+.lead{font-size:clamp(18px,1.6vw,23px);font-weight:300;line-height:1.46;letter-spacing:-.035em;margin:0 0 6px;max-width:36em}
+.lead p{margin:0 0 .7em;max-width:none}
 p{margin:0 0 1em;text-wrap:pretty;max-width:66ch}
 p:last-child{margin-bottom:0}
-section{border-top:1px solid var(--l);padding:36px 0 40px}
-section:first-child{border-top:0}
-h2{position:relative;font-family:Menlo,Consolas,"Liberation Mono",monospace;
-   font-size:clamp(24px,2.4vw,36px);line-height:1.12;letter-spacing:-.025em;font-weight:500;margin:0 0 24px}
-h2 i{position:absolute;right:100%;margin-right:.8em;font-style:normal;font-size:.55em;top:.25em}
+section{border-top:1px solid var(--l);padding:34px 0 38px;scroll-margin-top:16px}
+h2{position:relative;font-size:clamp(23px,2.3vw,33px);line-height:1.14;letter-spacing:-.035em;font-weight:500;margin:0 0 22px}
+h2 i{position:absolute;right:100%;margin-right:.8em;font-style:normal;font-size:.55em;top:.3em;color:var(--r);font-variant-numeric:tabular-nums}
 
-table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin-top:26px}
+/* ---- таблицы ---- */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;margin-top:24px}
 td,th{border-bottom:1px solid var(--l);text-align:left;padding:12px 0;vertical-align:top}
-th{border-color:currentColor;text-transform:uppercase;letter-spacing:.045em;font-size:11px;font-weight:400;color:#69717a}
-td:first-child,th:first-child{width:34%;padding-right:14px}
+th{border-color:currentColor;font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.06em;color:var(--g)}
+td:first-child,th:first-child{width:34%;padding-right:16px}
 tr:last-child td{border-bottom:0}
-article a{border-bottom:1px solid var(--l);padding-bottom:1px}
-article a:hover{border-color:var(--r)}
+kbd{font:inherit;white-space:nowrap}
 
-footer{border-top:1px solid;border-bottom:none;margin-top:16px;font-size:13px;color:#69717a;align-items:center}
+/* ---- подвал ---- */
+footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;
+  border-top:1px solid var(--ink);margin-top:48px;padding:22px 0 64px;font-size:12.5px;color:var(--g)}
 footer a{border-bottom:1px solid var(--l);padding-bottom:2px}
 footer a:hover{border-color:var(--r)}
 
 @media(max-width:850px){
   body{font-size:15px}
-  section{margin-left:34px}
+  .grid{display:block;padding-top:0}
+  aside{position:static;max-height:none;border-bottom:1px solid var(--l);padding:22px 0}
+  nav{columns:2;column-gap:24px}
+  nav a{padding:5px 0;break-inside:avoid}
+  section{margin-left:32px;scroll-margin-top:12px}
   h2 i{margin-right:9px}
   table{font-size:13px;overflow-wrap:anywhere}
-  .cover{padding:40px 0 34px}
 }
 @media(max-width:600px){
   header{display:grid;grid-template-columns:1fr auto;gap:8px}
-  header a{font-size:18px}
-  header span{grid-row:2;grid-column:1/-1;font-size:11px}
+  .wordmark{font-size:18px}
+  .tag{grid-row:2;grid-column:1/-1;font-size:11px}
   time{font-size:10px}
-  h1{font-size:15vw}
+  h1{font-size:14.5vw}
   h2{font-size:clamp(18px,5.4vw,22px)}
-  .lead{padding-top:28px}
+  nav{columns:1}
   footer{display:block}
   footer a{display:inline-block;margin-top:10px}
 }
-@media print{footer{display:none}section,tr{break-inside:avoid}body{font-size:11pt}}
+@media print{aside,footer{display:none}section,tr{break-inside:avoid}body{font-size:11pt}}
 </style>
+</head>
+<body id="top">
 
 <header>
-  <a href="https://vsetak.studio/">всё так</a>
-  <span>Технологии<br>на службе<br>здравого смысла</span>
+  <a class="wordmark" href="https://vsetak.studio/">всё так</a>
+  <span class="tag">Технологии<br>на службе<br>здравого смысла</span>
   <time datetime="2026-12-17">17.12.2026</time>
 </header>
 
 <div class="cover">
-  <h1><a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubMed<span class="arrow">↗</span></a><span class="sub">Анализ интерфейса</span></h1>
-  <p class="lead">У врача есть фамилия автора, обрывок названия или вопрос о лечении. Во всех трёх случаях PubMed предлагает начать с одной строки. Разница между задачами становится важна на следующем шаге.</p>
+  <h1><a href="https://pubmed.scardio.ru/v5/?profile=desktop" target="_blank" rel="noopener">Атлас PubMed<span class="arrow">↗</span></a><span class="sub">Анализ интерфейса</span></h1>
+  <p class="meta">Десктопная версия <a href="https://pubmed.scardio.ru/v5/?profile=desktop" target="_blank" rel="noopener">V5</a> · 17 декабря 2026</p>
 </div>
 
-<article>
-  <section>
-    <h2><i>01</i>С чего начать поиск</h2>
-    <p>Рядом с поиском стоит Advanced. Опытный читатель сразу может уточнить запрос. А как понять, когда пора переходить туда? Это проще объяснить на примере того, что уже известно о статье.</p>
-    <table>
-      <tr><th>Что известно</th><th>Какой путь предложить</th></tr>
-      <tr><td>Только тема</td><td>Начать с общей строки. Например, ввести <a href="https://pubmed.ncbi.nlm.nih.gov/?term=atrial+fibrillation" target="_blank" rel="noopener">atrial fibrillation</a> и оценить первые результаты.</td></tr>
-      <tr><td>Автор и год</td><td>В <a href="https://pubmed.ncbi.nlm.nih.gov/advanced/" target="_blank" rel="noopener">Advanced Search</a> задать фамилию и дату в разных полях. Так проще отличить автора от человека, о котором написана статья.</td></tr>
-      <tr><td>Журнал, том и страница</td><td>Перейти в <a href="https://pubmed.ncbi.nlm.nih.gov/citmatch/" target="_blank" rel="noopener">Single Citation Matcher</a>. По этим данным можно найти конкретную публикацию, даже если её название забыто.</td></tr>
-    </table>
-  </section>
+<div class="grid">
+  <aside>
+    <b>Содержание</b>
+    <nav>
+      <a href="#s1"><i>01</i>Фильтрация публикаций</a>
+      <a href="#s2"><i>02</i>Временная шкала</a>
+      <a href="#s3"><i>03</i>Ведущие журналы</a>
+      <a href="#s4"><i>04</i>Переход к первоисточнику</a>
+      <a href="#s5"><i>05</i>Предпросмотр публикаций</a>
+      <a href="#s6"><i>06</i>Возвращение к месту просмотра</a>
+      <a href="#s7"><i>07</i>Моя подборка</a>
+      <a href="#s8"><i>08</i>Связь карты и списка</a>
+      <a href="#s9"><i>09</i>Цветовая система</a>
+      <a href="#s10"><i>10</i>Левая панель</a>
+      <a href="#s11"><i>11</i>Легенда карты</a>
+      <a href="#s12"><i>12</i>Автоматическое вращение</a>
+      <a href="#s13"><i>13</i>Поиск внутри карты</a>
+      <a href="#s14"><i>14</i>Точность навигации</a>
+      <a href="#s15"><i>15</i>Плоское представление</a>
+      <a href="#s16"><i>↳</i>Приоритеты доработки</a>
+      <a href="#s17"><i>↳</i>Как проверить результат</a>
+    </nav>
+  </aside>
 
-  <section>
-    <h2><i>02</i>Две ссылки на один инструмент</h2>
-    <p>Под строкой поиска стоит Advanced, а в разделе Find — Advanced Search. Обе ссылки ведут на одну страницу. Повтор полезен для тех, кто сразу смотрит в каталог. Разные подписи оставляют вопрос, совпадают ли функции.</p>
-    <p>Я бы сохранил оба входа и дал им одну подпись. Свободное место в каталоге использовал бы для коротких пояснений.</p>
-    <table>
-      <tr><th>Инструмент</th><th>Предлагаемая подсказка</th></tr>
-      <tr><td>Advanced Search</td><td>Собрать запрос из нескольких условий</td></tr>
-      <tr><td>Clinical Queries</td><td>Найти исследования по клиническому вопросу</td></tr>
-      <tr><td>Single Citation Matcher</td><td>Найти статью по неполной ссылке</td></tr>
-    </table>
-  </section>
+  <article>
+    <div class="lead">
+      <p>Пространственная карта позволяет увидеть, как публикации группируются вокруг тем и как эти темы связаны между собой. Но как только я нахожу интересную работу, возникает вопрос — как её сохранить, прочитать и продолжить исследование с того же места?</p>
+      <p>Я бы сохранил саму концепцию карты и сосредоточился на трёх задачах — помочь пользователю сузить выборку, изучить соседние публикации и собрать собственный список для чтения.</p>
+    </div>
 
-  <section>
-    <h2><i>03</i>Что означает популярность</h2>
-    <p>В подборке Trending Articles рядом могут оказаться статьи, вышедшие с разницей в десятилетия. Подпись объясняет принцип отбора — у этих публикаций недавно выросла активность. Год издания помогает увидеть разницу между свежей статьёй и новым интересом к старой работе.</p>
-    <p>Я бы оставил пояснение прямо под заголовком и выделил год в каждой записи. Так при беглом просмотре легче заметить возраст источника. По месту в подборке нельзя судить о качестве исследования.</p>
-  </section>
+    <section id="s1">
+      <h2><i>01</i>Фильтрация публикаций</h2>
+      <p>Я бы добавил фильтры по периоду, журналам, типу исследования, числу цитирований, тематике, терминам MeSH и доступности полного текста.</p>
+      <p>Например, мне нужны систематические обзоры и метаанализы за последние пять лет из трёх журналов. После выбора журналов и периода я должен видеть на карте и в списке только подходящие работы, их количество и активные ограничения. Каждый фильтр можно снять отдельно или сбросить все сразу.</p>
+    </section>
 
-  <section>
-    <h2><i>04</i>Что проверить первым</h2>
-    <p>Дать читателям неполную ссылку на статью и попросить её найти. Одной группе показать текущую главную, другой — те же ссылки с пояснениями. Не подсказывать, каким инструментом пользоваться.</p>
-    <p>Сначала сравнить, сколько участников нашли верную запись. Затем посмотреть, сколько времени занял поиск и где пришлось вернуться назад. Если обычная строка справляется быстрее, вести всех через специальную форму незачем.</p>
-  </section>
-</article>
+    <section id="s2">
+      <h2><i>02</i>Временная шкала</h2>
+      <p>Шкала в блоке «Возраст темы» уже выглядит как интерактивный элемент. Хочется потянуть за края выделенного интервала и сразу увидеть, как меняется карта. При этом сейчас интервал описывает годы, на которые приходится половина статей.</p>
+      <p>Я бы разделил эти функции. Для выбора периода — два бегунка с точными годами. Над шкалой — гистограмма числа публикаций по годам. Медиану и интервал, в который попадает половина работ, оставить в аналитике.</p>
+    </section>
+
+    <section id="s3">
+      <h2><i>03</i>Ведущие журналы</h2>
+      <p>Сейчас клик по журналу переключает полное и сокращённое название. Полное название достаточно показывать при наведении, а клик я бы использовал для фильтрации.</p>
+      <p>Выбираю Hepatology — остаются его публикации. Добавляю World Journal of Gastroenterology — вижу работы из обоих журналов. Повторный клик снимает выбор. По тому же принципу можно выбирать термины и типы исследований.</p>
+    </section>
+
+    <section id="s4">
+      <h2><i>04</i>Переход к первоисточнику</h2>
+      <p>Сейчас в открытой карточке мне не удалось перейти к публикации или даже выделить и скопировать её название. На этом обрывается путь от поиска к чтению.</p>
+      <p>Главное действие в карточке — «Открыть в PubMed». Дополнительно я бы предусмотрел переход к издателю по DOI, ссылку на доступный полный текст, копирование библиографической ссылки, сохранение в подборку и просмотр связанных работ.</p>
+    </section>
+
+    <section id="s5">
+      <h2><i>05</i>Предпросмотр публикаций</h2>
+      <p>Чтобы понять, интересна ли мне статья, сейчас приходится открывать её и терять из виду участок карты, который я изучал. После возвращения нужно заново ориентироваться.</p>
+      <p>При наведении на точку я бы показывал небольшую карточку с названием, авторами, годом, журналом, типом исследования и числом цитирований. По клику карточку можно закрепить сбоку, сохранив в поле зрения выбранную точку и её окружение.</p>
+    </section>
+
+    <section id="s6">
+      <h2><i>06</i>Возвращение к месту просмотра</h2>
+      <p>После закрытия статьи или возврата из подтемы я ожидаю увидеть прежний ракурс, масштаб, выбранную точку, фильтры и позицию прокрутки списка. Просмотренные и сохранённые статьи стоит отмечать разными значками, чтобы было проще продолжить работу после перерыва.</p>
+    </section>
+
+    <section id="s7">
+      <h2><i>07</i>Моя подборка</h2>
+      <p>Во время исследования хочется откладывать заинтересовавшие статьи в один клик, свободно переходить между темами и уже потом спокойно читать собранные материалы.</p>
+      <p>Кнопку «В подборку» я бы добавил в превью, карточку и список статей. Количество сохранённых работ должно быть видно на любом уровне карты. Для начала достаточно сохранять подборку в браузере без регистрации. В дальнейшем можно добавить несколько подборок, обмен по ссылке и экспорт в RIS, BibTeX и CSV.</p>
+    </section>
+
+    <section id="s8">
+      <h2><i>08</i>Связь карты и списка</h2>
+      <p>При наведении на статью в правой панели я бы подсвечивал её точку на карте и наоборот. При выделении участка карты список должен показывать публикации из этой области.</p>
+      <p>Помимо топа по цитируемости, важно дать доступ ко всей выборке с сортировкой по дате, цитируемости и релевантности. Иначе легко пропустить свежие исследования, которые ещё не успели набрать много цитирований.</p>
+    </section>
+
+    <section id="s9">
+      <h2><i>09</i>Цветовая система</h2>
+      <p>Фиолетовый одновременно используется в маркировке данных, навигации, заголовках и переключателях. Когда я уже привык связывать цвет с определённым кластером, фиолетовая кнопка начинает восприниматься как элемент этого кластера.</p>
+      <p>Я бы оставил насыщенные цвета для обозначения принадлежности к группам и сделал сам интерфейс нейтральным.</p>
+      <table>
+        <tr><th>Элемент</th><th>Цветовое решение</th></tr>
+        <tr><td>Панели и навигация</td><td>Нейтральные оттенки серого</td></tr>
+        <tr><td>Текст</td><td>Белый и светло-серый</td></tr>
+        <tr><td>Кластеры и категории</td><td>Собственный цвет каждой группы</td></tr>
+        <tr><td>Выбранная точка</td><td>Контрастное белое кольцо</td></tr>
+      </table>
+    </section>
+
+    <section id="s10">
+      <h2><i>10</i>Левая панель</h2>
+      <p>Сейчас панель подробно объясняет, как устроен массив публикаций, но даёт мало возможностей повлиять на то, что видно на карте. Я бы поставил наверх название и краткое описание темы, число найденных статей и активные фильтры. Ниже расположил бы выбор периода, типов исследований, журналов и терминов.</p>
+      <p>Статистику цитирования и медианный год можно собрать в сворачиваемом разделе «Аналитика». Подробности расчётов, охват источников и дату выгрузки — в разделе «О данных». Краткие пояснения к незнакомым терминам удобно открывать по значку «?».</p>
+    </section>
+
+    <section id="s11">
+      <h2><i>11</i>Легенда карты</h2>
+      <p>Что означает размер точки? Чем объясняется расстояние между работами? Куда направлены связи? Я бы добавил компактную визуальную легенду с примерами точек и линий. При переключении между режимами «Смешанный», «По цитированиям» и «По смыслу» пояснения должны меняться вместе с картой.</p>
+    </section>
+
+    <section id="s12">
+      <h2><i>12</i>Автоматическое вращение</h2>
+      <p>Для первого знакомства с картой вращение — эффектный приём. В процессе работы приходится ловить движущуюся точку, а соседние публикации успевают сменить положение.</p>
+      <p>Я бы отключил вращение по умолчанию и оставил его в демонстрационном режиме. Если сохранить автоповорот, стоит существенно замедлить его и останавливать при наведении на карту.</p>
+    </section>
+
+    <section id="s13">
+      <h2><i>13</i>Поиск внутри карты</h2>
+      <p>Иногда отправная точка исследования — уже знакомая статья. Я бы дал возможность найти её по названию или PMID, показать на карте и изучить ближайшие работы. Поиск по автору, журналу и термину поможет увидеть, как публикации распределяются между темами.</p>
+    </section>
+
+    <section id="s14">
+      <h2><i>14</i>Точность навигации</h2>
+      <p>В плотных скоплениях попасть в конкретную точку бывает почти невозможно. Я бы увеличил область наведения и подсвечивал ближайшую к курсору публикацию до клика. Если несколько точек перекрываются, можно предложить выбор из короткого списка.</p>
+      <p>Когда фокус находится на карте, я бы добавил следующие сочетания клавиш.</p>
+      <table>
+        <tr><th>Клавиши</th><th>Действие</th></tr>
+        <tr><td><kbd>← ↑ ↓ →</kbd></td><td>Выбрать соседнюю точку</td></tr>
+        <tr><td><kbd>Shift + стрелки</kbd></td><td>Повернуть карту</td></tr>
+        <tr><td><kbd>+ / −</kbd></td><td>Изменить масштаб</td></tr>
+        <tr><td><kbd>Enter / Esc</kbd></td><td>Открыть статью / вернуться</td></tr>
+        <tr><td><kbd>Пробел</kbd></td><td>Добавить в подборку</td></tr>
+      </table>
+    </section>
+
+    <section id="s15">
+      <h2><i>15</i>Плоское представление</h2>
+      <p>Я бы протестировал переключатель 3D / 2D на плотных участках карты. В плоском режиме можно развести перекрывающиеся точки и упростить выделение групп. При переключении важно сохранить фильтры и выбранную публикацию.</p>
+    </section>
+
+    <section id="s16">
+      <h2><i>↳</i>Приоритеты доработки</h2>
+      <table>
+        <tr><th>Этап</th><th>Что сделать</th></tr>
+        <tr><td>В первую очередь</td><td>Фильтры по периоду, журналам и типам исследований, интерактивная шкала времени, переход к источнику, копирование, превью и сохранение ракурса</td></tr>
+        <tr><td>Следом</td><td>Подборка, связь карты со списком, цветовая система, структура панелей и настройка автовращения карты</td></tr>
+        <tr><td>Дальнейшее развитие</td><td>Поиск, клавиатурная навигация, экспорт, обмен подборками и тестирование 2D</td></tr>
+      </table>
+    </section>
+
+    <section id="s17">
+      <h2><i>↳</i>Как проверить результат</h2>
+      <p>Предлагаю проверить интерфейс на конкретной задаче. Пользователь открывает тему «Трансплантация печени», ограничивает период последними пятью годами, выбирает два журнала, изучает соседние работы и собирает подборку. Затем открывает первоисточник и возвращается к той же точке карты.</p>
+      <p>Главный критерий — удалось ли собрать список для чтения без повторного поиска статей и восстановления настроек вручную.</p>
+    </section>
+  </article>
+</div>
 
 <footer>
   <span>Экспертный разбор без пользовательского тестирования</span>
-  <a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">Источник · PubMed ↗</a>
+  <a href="#top">Наверх ↑</a>
 </footer>
+
+</body>
 </html>
